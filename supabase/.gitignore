@@ -1,0 +1,3 @@
+# Secret keys live here. Never commit or share this file.
+.env
+backups/

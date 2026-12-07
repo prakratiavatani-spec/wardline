@@ -1,0 +1,5902 @@
+{
+ "meta": {
+  "note": "Estimates from a model trained on synthetic data designed by the owner. Real performance needs real data.",
+  "targetMinutes": 180,
+  "aucModel": 0.917,
+  "aucBaseline": 0.904,
+  "bottleneckAccuracy": 0.6,
+  "calibration": [
+   {
+    "model said": 0.06,
+    "actually late": 0.0
+   },
+   {
+    "model said": 0.12,
+    "actually late": 0.09
+   },
+   {
+    "model said": 0.42,
+    "actually late": 0.45
+   },
+   {
+    "model said": 0.83,
+    "actually late": 0.82
+   },
+   {
+    "model said": 0.94,
+    "actually late": 0.86
+   }
+  ],
+  "topFeatures": {
+   "payer_type_Cash": 0.242,
+   "payer_type_TPA": 0.167,
+   "payer_type_Corporate": 0.114,
+   "payer_type_Govt scheme": 0.095,
+   "age": 0.07,
+   "insurer_Corporate tie-up": 0.067,
+   "num_medicines": 0.05,
+   "hour_advised": 0.039
+  }
+ },
+ "byId": {
+  "D00001": {
+   "risk": 0.509,
+   "level": "Medium",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Insurance (TPA) cases need approval first and usually take about 4.1 hours."
+   ]
+  },
+  "D00002": {
+   "risk": 0.061,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Nothing unusual about this discharge at the moment of advice."
+   ]
+  },
+  "D00003": {
+   "risk": 0.037,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Nothing unusual about this discharge at the moment of advice."
+   ]
+  },
+  "D00004": {
+   "risk": 0.053,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Advised after 2 pm, when billing and pharmacy queues are longer (about 3.0 hours)."
+   ]
+  },
+  "D00005": {
+   "risk": 0.116,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Advised after 2 pm, when billing and pharmacy queues are longer (about 3.0 hours)."
+   ]
+  },
+  "D00006": {
+   "risk": 0.333,
+   "level": "Low",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Insurance (TPA) cases need approval first and usually take about 4.1 hours."
+   ]
+  },
+  "D00007": {
+   "risk": 0.049,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Nothing unusual about this discharge at the moment of advice."
+   ]
+  },
+  "D00008": {
+   "risk": 0.801,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Government-scheme cases need pre-authorisation and usually take about 4.1 hours.",
+    "Pharmacy has 10 medicines to issue."
+   ]
+  },
+  "D00009": {
+   "risk": 0.077,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Nothing unusual about this discharge at the moment of advice."
+   ]
+  },
+  "D00010": {
+   "risk": 0.949,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Cases with Suraksha Health TPA usually take about 5.5 hours in total.",
+    "2 other discharges were already in progress on the ward."
+   ]
+  },
+  "D00011": {
+   "risk": 0.069,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Nothing unusual about this discharge at the moment of advice."
+   ]
+  },
+  "D00012": {
+   "risk": 0.178,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Advised after 2 pm, when billing and pharmacy queues are longer (about 3.0 hours).",
+    "Pharmacy has returns to process."
+   ]
+  },
+  "D00013": {
+   "risk": 0.841,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Insurance (TPA) cases need approval first and usually take about 4.1 hours.",
+    "Pharmacy has returns to process."
+   ]
+  },
+  "D00014": {
+   "risk": 0.092,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Pharmacy has 10 medicines to issue and returns to process."
+   ]
+  },
+  "D00015": {
+   "risk": 0.068,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Nothing unusual about this discharge at the moment of advice."
+   ]
+  },
+  "D00016": {
+   "risk": 0.097,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "3 other discharges were already in progress on the ward.",
+    "Pharmacy has 10 medicines to issue."
+   ]
+  },
+  "D00017": {
+   "risk": 0.909,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Insurance (TPA) cases need approval first and usually take about 4.1 hours.",
+    "4 other discharges were already in progress on the ward.",
+    "Pharmacy has returns to process."
+   ]
+  },
+  "D00018": {
+   "risk": 0.931,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Cases with Suraksha Health TPA usually take about 5.5 hours in total.",
+    "5 other discharges were already in progress on the ward."
+   ]
+  },
+  "D00019": {
+   "risk": 0.952,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Cases with Suraksha Health TPA usually take about 5.5 hours in total.",
+    "6 other discharges were already in progress on the ward."
+   ]
+  },
+  "D00020": {
+   "risk": 0.137,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Pharmacy has 13 medicines to issue and returns to process.",
+    "6 other discharges were already in progress on the ward."
+   ]
+  },
+  "D00021": {
+   "risk": 0.958,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Cases with Suraksha Health TPA usually take about 5.5 hours in total.",
+    "7 other discharges were already in progress on the ward."
+   ]
+  },
+  "D00022": {
+   "risk": 0.952,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Cases with Suraksha Health TPA usually take about 5.5 hours in total.",
+    "3 other discharges were already in progress on the ward."
+   ]
+  },
+  "D00023": {
+   "risk": 0.07,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Weekend discharges run slower here (about 3.4 hours)."
+   ]
+  },
+  "D00024": {
+   "risk": 0.146,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Weekend discharges run slower here (about 3.4 hours)."
+   ]
+  },
+  "D00025": {
+   "risk": 0.684,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Insurance (TPA) cases need approval first and usually take about 4.1 hours.",
+    "2 other discharges were already in progress on the ward.",
+    "Weekend discharges run slower here (about 3.4 hours)."
+   ]
+  },
+  "D00026": {
+   "risk": 0.932,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Insurance (TPA) cases need approval first and usually take about 4.1 hours.",
+    "Advised after 2 pm, when billing and pharmacy queues are longer (about 3.0 hours).",
+    "Weekend discharges run slower here (about 3.4 hours)."
+   ]
+  },
+  "D00027": {
+   "risk": 0.815,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Insurance (TPA) cases need approval first and usually take about 4.1 hours.",
+    "2 other discharges were already in progress on the ward.",
+    "Weekend discharges run slower here (about 3.4 hours)."
+   ]
+  },
+  "D00028": {
+   "risk": 0.198,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Weekend discharges run slower here (about 3.4 hours).",
+    "Pharmacy has returns to process."
+   ]
+  },
+  "D00029": {
+   "risk": 0.948,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Cases with Suraksha Health TPA usually take about 5.5 hours in total.",
+    "Weekend discharges run slower here (about 3.4 hours)."
+   ]
+  },
+  "D00030": {
+   "risk": 0.837,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Insurance (TPA) cases need approval first and usually take about 4.1 hours.",
+    "2 other discharges were already in progress on the ward.",
+    "Weekend discharges run slower here (about 3.4 hours)."
+   ]
+  },
+  "D00031": {
+   "risk": 0.983,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Cases with Suraksha Health TPA usually take about 5.5 hours in total.",
+    "Weekend discharges run slower here (about 3.4 hours)."
+   ]
+  },
+  "D00032": {
+   "risk": 0.959,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Cases with Suraksha Health TPA usually take about 5.5 hours in total.",
+    "Weekend discharges run slower here (about 3.4 hours).",
+    "Advised after 2 pm, when billing and pharmacy queues are longer (about 3.0 hours)."
+   ]
+  },
+  "D00033": {
+   "risk": 0.785,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Government-scheme cases need pre-authorisation and usually take about 4.1 hours.",
+    "Pharmacy has 10 medicines to issue."
+   ]
+  },
+  "D00034": {
+   "risk": 0.671,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Insurance (TPA) cases need approval first and usually take about 4.1 hours."
+   ]
+  },
+  "D00035": {
+   "risk": 0.895,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Insurance (TPA) cases need approval first and usually take about 4.1 hours.",
+    "2 other discharges were already in progress on the ward."
+   ]
+  },
+  "D00036": {
+   "risk": 0.118,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "3 other discharges were already in progress on the ward.",
+    "Pharmacy has 9 medicines to issue."
+   ]
+  },
+  "D00037": {
+   "risk": 0.881,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Government-scheme cases need pre-authorisation and usually take about 4.1 hours.",
+    "4 other discharges were already in progress on the ward.",
+    "Pharmacy has 10 medicines to issue."
+   ]
+  },
+  "D00038": {
+   "risk": 0.914,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Government-scheme cases need pre-authorisation and usually take about 4.1 hours.",
+    "Pharmacy has 10 medicines to issue and returns to process.",
+    "5 other discharges were already in progress on the ward."
+   ]
+  },
+  "D00039": {
+   "risk": 0.109,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "6 other discharges were already in progress on the ward."
+   ]
+  },
+  "D00040": {
+   "risk": 0.914,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Government-scheme cases need pre-authorisation and usually take about 4.1 hours.",
+    "Pharmacy has 14 medicines to issue.",
+    "7 other discharges were already in progress on the ward."
+   ]
+  },
+  "D00041": {
+   "risk": 0.278,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "7 other discharges were already in progress on the ward.",
+    "Advised after 2 pm, when billing and pharmacy queues are longer (about 3.0 hours).",
+    "Pharmacy has returns to process."
+   ]
+  },
+  "D00042": {
+   "risk": 0.461,
+   "level": "Medium",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Insurance (TPA) cases need approval first and usually take about 4.1 hours."
+   ]
+  },
+  "D00043": {
+   "risk": 0.072,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Nothing unusual about this discharge at the moment of advice."
+   ]
+  },
+  "D00044": {
+   "risk": 0.953,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Cases with Suraksha Health TPA usually take about 5.5 hours in total.",
+    "2 other discharges were already in progress on the ward."
+   ]
+  },
+  "D00045": {
+   "risk": 0.818,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Government-scheme cases need pre-authorisation and usually take about 4.1 hours.",
+    "3 other discharges were already in progress on the ward."
+   ]
+  },
+  "D00046": {
+   "risk": 0.091,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "4 other discharges were already in progress on the ward."
+   ]
+  },
+  "D00047": {
+   "risk": 0.154,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Advised after 2 pm, when billing and pharmacy queues are longer (about 3.0 hours).",
+    "3 other discharges were already in progress on the ward."
+   ]
+  },
+  "D00048": {
+   "risk": 0.329,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "3 other discharges were already in progress on the ward.",
+    "Pharmacy has returns to process.",
+    "Advised after 2 pm, when billing and pharmacy queues are longer (about 3.0 hours)."
+   ]
+  },
+  "D00049": {
+   "risk": 0.751,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Government-scheme cases need pre-authorisation and usually take about 4.1 hours.",
+    "2 other discharges were already in progress on the ward.",
+    "Advised after 2 pm, when billing and pharmacy queues are longer (about 3.0 hours)."
+   ]
+  },
+  "D00050": {
+   "risk": 0.087,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Pharmacy has returns to process."
+   ]
+  },
+  "D00051": {
+   "risk": 0.027,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Nothing unusual about this discharge at the moment of advice."
+   ]
+  },
+  "D00052": {
+   "risk": 0.105,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Pharmacy has returns to process."
+   ]
+  },
+  "D00053": {
+   "risk": 0.903,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Cases with Suraksha Health TPA usually take about 5.5 hours in total.",
+    "2 other discharges were already in progress on the ward."
+   ]
+  },
+  "D00054": {
+   "risk": 0.686,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Insurance (TPA) cases need approval first and usually take about 4.1 hours.",
+    "3 other discharges were already in progress on the ward."
+   ]
+  },
+  "D00055": {
+   "risk": 0.902,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Cases with Suraksha Health TPA usually take about 5.5 hours in total.",
+    "3 other discharges were already in progress on the ward."
+   ]
+  },
+  "D00056": {
+   "risk": 0.082,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "4 other discharges were already in progress on the ward."
+   ]
+  },
+  "D00057": {
+   "risk": 0.693,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Government-scheme cases need pre-authorisation and usually take about 4.1 hours.",
+    "4 other discharges were already in progress on the ward."
+   ]
+  },
+  "D00058": {
+   "risk": 0.084,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "5 other discharges were already in progress on the ward.",
+    "Pharmacy has 9 medicines to issue."
+   ]
+  },
+  "D00059": {
+   "risk": 0.884,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Insurance (TPA) cases need approval first and usually take about 4.1 hours.",
+    "5 other discharges were already in progress on the ward."
+   ]
+  },
+  "D00060": {
+   "risk": 0.901,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Insurance (TPA) cases need approval first and usually take about 4.1 hours.",
+    "3 other discharges were already in progress on the ward.",
+    "Advised after 2 pm, when billing and pharmacy queues are longer (about 3.0 hours)."
+   ]
+  },
+  "D00061": {
+   "risk": 0.055,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Nothing unusual about this discharge at the moment of advice."
+   ]
+  },
+  "D00062": {
+   "risk": 0.661,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Insurance (TPA) cases need approval first and usually take about 4.1 hours.",
+    "Pharmacy has 10 medicines to issue."
+   ]
+  },
+  "D00063": {
+   "risk": 0.057,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Nothing unusual about this discharge at the moment of advice."
+   ]
+  },
+  "D00064": {
+   "risk": 0.048,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Nothing unusual about this discharge at the moment of advice."
+   ]
+  },
+  "D00065": {
+   "risk": 0.266,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Advised after 2 pm, when billing and pharmacy queues are longer (about 3.0 hours).",
+    "Pharmacy has 9 medicines to issue and returns to process.",
+    "2 other discharges were already in progress on the ward."
+   ]
+  },
+  "D00066": {
+   "risk": 0.15,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Advised after 2 pm, when billing and pharmacy queues are longer (about 3.0 hours).",
+    "Pharmacy has returns to process.",
+    "2 other discharges were already in progress on the ward."
+   ]
+  },
+  "D00067": {
+   "risk": 0.126,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Pharmacy has returns to process."
+   ]
+  },
+  "D00068": {
+   "risk": 0.126,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Nothing unusual about this discharge at the moment of advice."
+   ]
+  },
+  "D00069": {
+   "risk": 0.068,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Pharmacy has returns to process."
+   ]
+  },
+  "D00070": {
+   "risk": 0.737,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Insurance (TPA) cases need approval first and usually take about 4.1 hours.",
+    "Advised after 2 pm, when billing and pharmacy queues are longer (about 3.0 hours)."
+   ]
+  },
+  "D00071": {
+   "risk": 0.13,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Advised after 2 pm, when billing and pharmacy queues are longer (about 3.0 hours).",
+    "2 other discharges were already in progress on the ward."
+   ]
+  },
+  "D00072": {
+   "risk": 0.915,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Insurance (TPA) cases need approval first and usually take about 4.1 hours.",
+    "3 other discharges were already in progress on the ward."
+   ]
+  },
+  "D00073": {
+   "risk": 0.923,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Government-scheme cases need pre-authorisation and usually take about 4.1 hours.",
+    "Pharmacy has 11 medicines to issue and returns to process.",
+    "4 other discharges were already in progress on the ward."
+   ]
+  },
+  "D00074": {
+   "risk": 0.191,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Pharmacy has 13 medicines to issue and returns to process.",
+    "3 other discharges were already in progress on the ward.",
+    "Advised after 2 pm, when billing and pharmacy queues are longer (about 3.0 hours)."
+   ]
+  },
+  "D00075": {
+   "risk": 0.137,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Weekend discharges run slower here (about 3.4 hours).",
+    "Pharmacy has returns to process."
+   ]
+  },
+  "D00076": {
+   "risk": 0.401,
+   "level": "Medium",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Insurance (TPA) cases need approval first and usually take about 4.1 hours.",
+    "Weekend discharges run slower here (about 3.4 hours)."
+   ]
+  },
+  "D00077": {
+   "risk": 0.851,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Government-scheme cases need pre-authorisation and usually take about 4.1 hours.",
+    "Weekend discharges run slower here (about 3.4 hours)."
+   ]
+  },
+  "D00078": {
+   "risk": 0.959,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Insurance (TPA) cases need approval first and usually take about 4.1 hours.",
+    "2 other discharges were already in progress on the ward.",
+    "Advised after 2 pm, when billing and pharmacy queues are longer (about 3.0 hours)."
+   ]
+  },
+  "D00079": {
+   "risk": 0.95,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Cases with Suraksha Health TPA usually take about 5.5 hours in total.",
+    "2 other discharges were already in progress on the ward.",
+    "Weekend discharges run slower here (about 3.4 hours)."
+   ]
+  },
+  "D00080": {
+   "risk": 0.747,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Insurance (TPA) cases need approval first and usually take about 4.1 hours.",
+    "Weekend discharges run slower here (about 3.4 hours)."
+   ]
+  },
+  "D00081": {
+   "risk": 0.888,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Government-scheme cases need pre-authorisation and usually take about 4.1 hours.",
+    "Pharmacy has 10 medicines to issue and returns to process.",
+    "Weekend discharges run slower here (about 3.4 hours)."
+   ]
+  },
+  "D00082": {
+   "risk": 0.683,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Government-scheme cases need pre-authorisation and usually take about 4.1 hours.",
+    "Weekend discharges run slower here (about 3.4 hours).",
+    "2 other discharges were already in progress on the ward."
+   ]
+  },
+  "D00083": {
+   "risk": 0.128,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "3 other discharges were already in progress on the ward.",
+    "Weekend discharges run slower here (about 3.4 hours).",
+    "Pharmacy has returns to process."
+   ]
+  },
+  "D00084": {
+   "risk": 0.189,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Weekend discharges run slower here (about 3.4 hours).",
+    "Advised after 2 pm, when billing and pharmacy queues are longer (about 3.0 hours).",
+    "Pharmacy has 14 medicines to issue."
+   ]
+  },
+  "D00085": {
+   "risk": 0.733,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Government-scheme cases need pre-authorisation and usually take about 4.1 hours."
+   ]
+  },
+  "D00086": {
+   "risk": 0.879,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Government-scheme cases need pre-authorisation and usually take about 4.1 hours."
+   ]
+  },
+  "D00087": {
+   "risk": 0.064,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Nothing unusual about this discharge at the moment of advice."
+   ]
+  },
+  "D00088": {
+   "risk": 0.911,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Insurance (TPA) cases need approval first and usually take about 4.1 hours.",
+    "3 other discharges were already in progress on the ward."
+   ]
+  },
+  "D00089": {
+   "risk": 0.572,
+   "level": "Medium",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "4 other discharges were already in progress on the ward.",
+    "Pharmacy has 9 medicines to issue and returns to process."
+   ]
+  },
+  "D00090": {
+   "risk": 0.884,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Government-scheme cases need pre-authorisation and usually take about 4.1 hours.",
+    "Pharmacy has 9 medicines to issue and returns to process.",
+    "5 other discharges were already in progress on the ward."
+   ]
+  },
+  "D00091": {
+   "risk": 0.079,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "6 other discharges were already in progress on the ward."
+   ]
+  },
+  "D00092": {
+   "risk": 0.284,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "6 other discharges were already in progress on the ward.",
+    "Pharmacy has returns to process."
+   ]
+  },
+  "D00093": {
+   "risk": 0.69,
+   "level": "High",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "4 other discharges were already in progress on the ward.",
+    "Pharmacy has 10 medicines to issue and returns to process.",
+    "Advised after 2 pm, when billing and pharmacy queues are longer (about 3.0 hours)."
+   ]
+  },
+  "D00094": {
+   "risk": 0.21,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Advised after 2 pm, when billing and pharmacy queues are longer (about 3.0 hours).",
+    "2 other discharges were already in progress on the ward."
+   ]
+  },
+  "D00095": {
+   "risk": 0.107,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Pharmacy has 11 medicines to issue."
+   ]
+  },
+  "D00096": {
+   "risk": 0.807,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Insurance (TPA) cases need approval first and usually take about 4.1 hours."
+   ]
+  },
+  "D00097": {
+   "risk": 0.054,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Nothing unusual about this discharge at the moment of advice."
+   ]
+  },
+  "D00098": {
+   "risk": 0.951,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Cases with Suraksha Health TPA usually take about 5.5 hours in total.",
+    "2 other discharges were already in progress on the ward."
+   ]
+  },
+  "D00099": {
+   "risk": 0.152,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Pharmacy has 11 medicines to issue and returns to process.",
+    "3 other discharges were already in progress on the ward."
+   ]
+  },
+  "D00100": {
+   "risk": 0.908,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Insurance (TPA) cases need approval first and usually take about 4.1 hours.",
+    "3 other discharges were already in progress on the ward.",
+    "Pharmacy has returns to process."
+   ]
+  },
+  "D00101": {
+   "risk": 0.904,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Insurance (TPA) cases need approval first and usually take about 4.1 hours.",
+    "2 other discharges were already in progress on the ward.",
+    "Pharmacy has 9 medicines to issue."
+   ]
+  },
+  "D00102": {
+   "risk": 0.864,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Cases with Suraksha Health TPA usually take about 5.5 hours in total."
+   ]
+  },
+  "D00103": {
+   "risk": 0.673,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Government-scheme cases need pre-authorisation and usually take about 4.1 hours.",
+    "Pharmacy has 14 medicines to issue."
+   ]
+  },
+  "D00104": {
+   "risk": 0.844,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Insurance (TPA) cases need approval first and usually take about 4.1 hours.",
+    "2 other discharges were already in progress on the ward.",
+    "Pharmacy has 9 medicines to issue and returns to process."
+   ]
+  },
+  "D00105": {
+   "risk": 0.86,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Insurance (TPA) cases need approval first and usually take about 4.1 hours.",
+    "3 other discharges were already in progress on the ward."
+   ]
+  },
+  "D00106": {
+   "risk": 0.925,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Cases with Suraksha Health TPA usually take about 5.5 hours in total.",
+    "3 other discharges were already in progress on the ward."
+   ]
+  },
+  "D00107": {
+   "risk": 0.04,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Nothing unusual about this discharge at the moment of advice."
+   ]
+  },
+  "D00108": {
+   "risk": 0.085,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Nothing unusual about this discharge at the moment of advice."
+   ]
+  },
+  "D00109": {
+   "risk": 0.09,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Nothing unusual about this discharge at the moment of advice."
+   ]
+  },
+  "D00110": {
+   "risk": 0.751,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Insurance (TPA) cases need approval first and usually take about 4.1 hours.",
+    "2 other discharges were already in progress on the ward."
+   ]
+  },
+  "D00111": {
+   "risk": 0.815,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Government-scheme cases need pre-authorisation and usually take about 4.1 hours.",
+    "3 other discharges were already in progress on the ward."
+   ]
+  },
+  "D00112": {
+   "risk": 0.842,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Insurance (TPA) cases need approval first and usually take about 4.1 hours.",
+    "3 other discharges were already in progress on the ward."
+   ]
+  },
+  "D00113": {
+   "risk": 0.919,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Insurance (TPA) cases need approval first and usually take about 4.1 hours.",
+    "3 other discharges were already in progress on the ward."
+   ]
+  },
+  "D00114": {
+   "risk": 0.96,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Cases with Suraksha Health TPA usually take about 5.5 hours in total.",
+    "4 other discharges were already in progress on the ward."
+   ]
+  },
+  "D00115": {
+   "risk": 0.145,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Pharmacy has returns to process.",
+    "Advised after 2 pm, when billing and pharmacy queues are longer (about 3.0 hours)."
+   ]
+  },
+  "D00116": {
+   "risk": 0.833,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Insurance (TPA) cases need approval first and usually take about 4.1 hours.",
+    "Pharmacy has 10 medicines to issue and returns to process."
+   ]
+  },
+  "D00117": {
+   "risk": 0.043,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Nothing unusual about this discharge at the moment of advice."
+   ]
+  },
+  "D00118": {
+   "risk": 0.865,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Government-scheme cases need pre-authorisation and usually take about 4.1 hours."
+   ]
+  },
+  "D00119": {
+   "risk": 0.939,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Cases with Suraksha Health TPA usually take about 5.5 hours in total."
+   ]
+  },
+  "D00120": {
+   "risk": 0.872,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Insurance (TPA) cases need approval first and usually take about 4.1 hours.",
+    "2 other discharges were already in progress on the ward."
+   ]
+  },
+  "D00121": {
+   "risk": 0.292,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Pharmacy has returns to process.",
+    "3 other discharges were already in progress on the ward."
+   ]
+  },
+  "D00122": {
+   "risk": 0.579,
+   "level": "Medium",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Government-scheme cases need pre-authorisation and usually take about 4.1 hours.",
+    "4 other discharges were already in progress on the ward."
+   ]
+  },
+  "D00123": {
+   "risk": 0.087,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "5 other discharges were already in progress on the ward."
+   ]
+  },
+  "D00124": {
+   "risk": 0.119,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "6 other discharges were already in progress on the ward.",
+    "Advised after 2 pm, when billing and pharmacy queues are longer (about 3.0 hours)."
+   ]
+  },
+  "D00125": {
+   "risk": 0.673,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Insurance (TPA) cases need approval first and usually take about 4.1 hours.",
+    "7 other discharges were already in progress on the ward.",
+    "Advised after 2 pm, when billing and pharmacy queues are longer (about 3.0 hours)."
+   ]
+  },
+  "D00126": {
+   "risk": 0.167,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Pharmacy has returns to process.",
+    "Weekend discharges run slower here (about 3.4 hours)."
+   ]
+  },
+  "D00127": {
+   "risk": 0.158,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Pharmacy has 11 medicines to issue and returns to process.",
+    "Weekend discharges run slower here (about 3.4 hours)."
+   ]
+  },
+  "D00128": {
+   "risk": 0.883,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Insurance (TPA) cases need approval first and usually take about 4.1 hours.",
+    "2 other discharges were already in progress on the ward.",
+    "Pharmacy has returns to process."
+   ]
+  },
+  "D00129": {
+   "risk": 0.031,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Nothing unusual about this discharge at the moment of advice."
+   ]
+  },
+  "D00130": {
+   "risk": 0.134,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Weekend discharges run slower here (about 3.4 hours).",
+    "Pharmacy has returns to process."
+   ]
+  },
+  "D00131": {
+   "risk": 0.231,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Weekend discharges run slower here (about 3.4 hours).",
+    "Advised after 2 pm, when billing and pharmacy queues are longer (about 3.0 hours).",
+    "Pharmacy has returns to process."
+   ]
+  },
+  "D00132": {
+   "risk": 0.096,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Weekend discharges run slower here (about 3.4 hours)."
+   ]
+  },
+  "D00133": {
+   "risk": 0.947,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Cases with Suraksha Health TPA usually take about 5.5 hours in total.",
+    "Weekend discharges run slower here (about 3.4 hours).",
+    "Pharmacy has returns to process."
+   ]
+  },
+  "D00134": {
+   "risk": 0.1,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Weekend discharges run slower here (about 3.4 hours)."
+   ]
+  },
+  "D00135": {
+   "risk": 0.871,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Government-scheme cases need pre-authorisation and usually take about 4.1 hours.",
+    "Weekend discharges run slower here (about 3.4 hours)."
+   ]
+  },
+  "D00136": {
+   "risk": 0.97,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Insurance (TPA) cases need approval first and usually take about 4.1 hours.",
+    "Weekend discharges run slower here (about 3.4 hours).",
+    "Advised after 2 pm, when billing and pharmacy queues are longer (about 3.0 hours)."
+   ]
+  },
+  "D00137": {
+   "risk": 0.941,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Insurance (TPA) cases need approval first and usually take about 4.1 hours.",
+    "Weekend discharges run slower here (about 3.4 hours).",
+    "2 other discharges were already in progress on the ward."
+   ]
+  },
+  "D00138": {
+   "risk": 0.788,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Insurance (TPA) cases need approval first and usually take about 4.1 hours."
+   ]
+  },
+  "D00139": {
+   "risk": 0.133,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Pharmacy has 10 medicines to issue and returns to process."
+   ]
+  },
+  "D00140": {
+   "risk": 0.136,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Pharmacy has returns to process.",
+    "2 other discharges were already in progress on the ward."
+   ]
+  },
+  "D00141": {
+   "risk": 0.494,
+   "level": "Medium",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "3 other discharges were already in progress on the ward.",
+    "Pharmacy has 9 medicines to issue and returns to process."
+   ]
+  },
+  "D00142": {
+   "risk": 0.295,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "4 other discharges were already in progress on the ward.",
+    "Pharmacy has returns to process."
+   ]
+  },
+  "D00143": {
+   "risk": 0.819,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Insurance (TPA) cases need approval first and usually take about 4.1 hours.",
+    "4 other discharges were already in progress on the ward."
+   ]
+  },
+  "D00144": {
+   "risk": 0.288,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Advised after 2 pm, when billing and pharmacy queues are longer (about 3.0 hours).",
+    "2 other discharges were already in progress on the ward."
+   ]
+  },
+  "D00145": {
+   "risk": 0.891,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Government-scheme cases need pre-authorisation and usually take about 4.1 hours.",
+    "Pharmacy has 16 medicines to issue.",
+    "2 other discharges were already in progress on the ward."
+   ]
+  },
+  "D00146": {
+   "risk": 0.048,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Pharmacy has 11 medicines to issue and returns to process."
+   ]
+  },
+  "D00147": {
+   "risk": 0.037,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Nothing unusual about this discharge at the moment of advice."
+   ]
+  },
+  "D00148": {
+   "risk": 0.882,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Insurance (TPA) cases need approval first and usually take about 4.1 hours.",
+    "2 other discharges were already in progress on the ward."
+   ]
+  },
+  "D00149": {
+   "risk": 0.886,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Insurance (TPA) cases need approval first and usually take about 4.1 hours.",
+    "3 other discharges were already in progress on the ward.",
+    "Pharmacy has returns to process."
+   ]
+  },
+  "D00150": {
+   "risk": 0.101,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "4 other discharges were already in progress on the ward.",
+    "Pharmacy has returns to process."
+   ]
+  },
+  "D00151": {
+   "risk": 0.835,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Government-scheme cases need pre-authorisation and usually take about 4.1 hours.",
+    "Pharmacy has 11 medicines to issue and returns to process.",
+    "5 other discharges were already in progress on the ward."
+   ]
+  },
+  "D00152": {
+   "risk": 0.901,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Insurance (TPA) cases need approval first and usually take about 4.1 hours.",
+    "6 other discharges were already in progress on the ward."
+   ]
+  },
+  "D00153": {
+   "risk": 0.094,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "6 other discharges were already in progress on the ward."
+   ]
+  },
+  "D00154": {
+   "risk": 0.076,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Pharmacy has returns to process.",
+    "Advised after 2 pm, when billing and pharmacy queues are longer (about 3.0 hours)."
+   ]
+  },
+  "D00155": {
+   "risk": 0.075,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Nothing unusual about this discharge at the moment of advice."
+   ]
+  },
+  "D00156": {
+   "risk": 0.931,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Cases with Suraksha Health TPA usually take about 5.5 hours in total."
+   ]
+  },
+  "D00157": {
+   "risk": 0.824,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Insurance (TPA) cases need approval first and usually take about 4.1 hours."
+   ]
+  },
+  "D00158": {
+   "risk": 0.075,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "2 other discharges were already in progress on the ward."
+   ]
+  },
+  "D00159": {
+   "risk": 0.761,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Insurance (TPA) cases need approval first and usually take about 4.1 hours.",
+    "3 other discharges were already in progress on the ward."
+   ]
+  },
+  "D00160": {
+   "risk": 0.079,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Pharmacy has 10 medicines to issue.",
+    "3 other discharges were already in progress on the ward."
+   ]
+  },
+  "D00161": {
+   "risk": 0.909,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Insurance (TPA) cases need approval first and usually take about 4.1 hours.",
+    "3 other discharges were already in progress on the ward.",
+    "Advised after 2 pm, when billing and pharmacy queues are longer (about 3.0 hours)."
+   ]
+  },
+  "D00162": {
+   "risk": 0.073,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Nothing unusual about this discharge at the moment of advice."
+   ]
+  },
+  "D00163": {
+   "risk": 0.043,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Nothing unusual about this discharge at the moment of advice."
+   ]
+  },
+  "D00164": {
+   "risk": 0.929,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Cases with Suraksha Health TPA usually take about 5.5 hours in total."
+   ]
+  },
+  "D00165": {
+   "risk": 0.043,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Nothing unusual about this discharge at the moment of advice."
+   ]
+  },
+  "D00166": {
+   "risk": 0.883,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Government-scheme cases need pre-authorisation and usually take about 4.1 hours.",
+    "Pharmacy has 12 medicines to issue and returns to process.",
+    "3 other discharges were already in progress on the ward."
+   ]
+  },
+  "D00167": {
+   "risk": 0.57,
+   "level": "Medium",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Government-scheme cases need pre-authorisation and usually take about 4.1 hours.",
+    "4 other discharges were already in progress on the ward."
+   ]
+  },
+  "D00168": {
+   "risk": 0.788,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Insurance (TPA) cases need approval first and usually take about 4.1 hours.",
+    "3 other discharges were already in progress on the ward."
+   ]
+  },
+  "D00169": {
+   "risk": 0.773,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Government-scheme cases need pre-authorisation and usually take about 4.1 hours.",
+    "Advised after 2 pm, when billing and pharmacy queues are longer (about 3.0 hours).",
+    "4 other discharges were already in progress on the ward."
+   ]
+  },
+  "D00170": {
+   "risk": 0.039,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Nothing unusual about this discharge at the moment of advice."
+   ]
+  },
+  "D00171": {
+   "risk": 0.913,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Cases with Suraksha Health TPA usually take about 5.5 hours in total."
+   ]
+  },
+  "D00172": {
+   "risk": 0.086,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Pharmacy has returns to process."
+   ]
+  },
+  "D00173": {
+   "risk": 0.053,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "3 other discharges were already in progress on the ward."
+   ]
+  },
+  "D00174": {
+   "risk": 0.11,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "3 other discharges were already in progress on the ward.",
+    "Pharmacy has returns to process."
+   ]
+  },
+  "D00175": {
+   "risk": 0.099,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "4 other discharges were already in progress on the ward."
+   ]
+  },
+  "D00176": {
+   "risk": 0.723,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Insurance (TPA) cases need approval first and usually take about 4.1 hours.",
+    "3 other discharges were already in progress on the ward."
+   ]
+  },
+  "D00177": {
+   "risk": 0.068,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Nothing unusual about this discharge at the moment of advice."
+   ]
+  },
+  "D00178": {
+   "risk": 0.113,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Weekend discharges run slower here (about 3.4 hours)."
+   ]
+  },
+  "D00179": {
+   "risk": 0.895,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Insurance (TPA) cases need approval first and usually take about 4.1 hours.",
+    "Weekend discharges run slower here (about 3.4 hours)."
+   ]
+  },
+  "D00180": {
+   "risk": 0.119,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Weekend discharges run slower here (about 3.4 hours)."
+   ]
+  },
+  "D00181": {
+   "risk": 0.124,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "3 other discharges were already in progress on the ward.",
+    "Weekend discharges run slower here (about 3.4 hours)."
+   ]
+  },
+  "D00182": {
+   "risk": 0.962,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Cases with Suraksha Health TPA usually take about 5.5 hours in total.",
+    "Weekend discharges run slower here (about 3.4 hours)."
+   ]
+  },
+  "D00183": {
+   "risk": 0.957,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Cases with Suraksha Health TPA usually take about 5.5 hours in total.",
+    "Weekend discharges run slower here (about 3.4 hours)."
+   ]
+  },
+  "D00184": {
+   "risk": 0.963,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Cases with Suraksha Health TPA usually take about 5.5 hours in total."
+   ]
+  },
+  "D00185": {
+   "risk": 0.033,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Nothing unusual about this discharge at the moment of advice."
+   ]
+  },
+  "D00186": {
+   "risk": 0.903,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Government-scheme cases need pre-authorisation and usually take about 4.1 hours.",
+    "Pharmacy has 9 medicines to issue.",
+    "Weekend discharges run slower here (about 3.4 hours)."
+   ]
+  },
+  "D00187": {
+   "risk": 0.845,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Government-scheme cases need pre-authorisation and usually take about 4.1 hours.",
+    "Weekend discharges run slower here (about 3.4 hours).",
+    "Pharmacy has returns to process."
+   ]
+  },
+  "D00188": {
+   "risk": 0.528,
+   "level": "Medium",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Weekend discharges run slower here (about 3.4 hours).",
+    "Advised after 2 pm, when billing and pharmacy queues are longer (about 3.0 hours).",
+    "Pharmacy has returns to process."
+   ]
+  },
+  "D00189": {
+   "risk": 0.087,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Nothing unusual about this discharge at the moment of advice."
+   ]
+  },
+  "D00190": {
+   "risk": 0.089,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Nothing unusual about this discharge at the moment of advice."
+   ]
+  },
+  "D00191": {
+   "risk": 0.237,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "2 other discharges were already in progress on the ward.",
+    "Pharmacy has 9 medicines to issue."
+   ]
+  },
+  "D00192": {
+   "risk": 0.093,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Pharmacy has returns to process."
+   ]
+  },
+  "D00193": {
+   "risk": 0.798,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Insurance (TPA) cases need approval first and usually take about 4.1 hours."
+   ]
+  },
+  "D00194": {
+   "risk": 0.142,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Advised after 2 pm, when billing and pharmacy queues are longer (about 3.0 hours)."
+   ]
+  },
+  "D00195": {
+   "risk": 0.067,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Nothing unusual about this discharge at the moment of advice."
+   ]
+  },
+  "D00196": {
+   "risk": 0.679,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Government-scheme cases need pre-authorisation and usually take about 4.1 hours."
+   ]
+  },
+  "D00197": {
+   "risk": 0.058,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Nothing unusual about this discharge at the moment of advice."
+   ]
+  },
+  "D00198": {
+   "risk": 0.079,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Nothing unusual about this discharge at the moment of advice."
+   ]
+  },
+  "D00199": {
+   "risk": 0.12,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "3 other discharges were already in progress on the ward."
+   ]
+  },
+  "D00200": {
+   "risk": 0.962,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Cases with Suraksha Health TPA usually take about 5.5 hours in total.",
+    "4 other discharges were already in progress on the ward."
+   ]
+  },
+  "D00201": {
+   "risk": 0.053,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Nothing unusual about this discharge at the moment of advice."
+   ]
+  },
+  "D00202": {
+   "risk": 0.047,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Nothing unusual about this discharge at the moment of advice."
+   ]
+  },
+  "D00203": {
+   "risk": 0.075,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Advised after 2 pm, when billing and pharmacy queues are longer (about 3.0 hours)."
+   ]
+  },
+  "D00204": {
+   "risk": 0.092,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Pharmacy has returns to process."
+   ]
+  },
+  "D00205": {
+   "risk": 0.045,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Nothing unusual about this discharge at the moment of advice."
+   ]
+  },
+  "D00206": {
+   "risk": 0.463,
+   "level": "Medium",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Government-scheme cases need pre-authorisation and usually take about 4.1 hours."
+   ]
+  },
+  "D00207": {
+   "risk": 0.557,
+   "level": "Medium",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Government-scheme cases need pre-authorisation and usually take about 4.1 hours.",
+    "Pharmacy has 11 medicines to issue."
+   ]
+  },
+  "D00208": {
+   "risk": 0.093,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Pharmacy has returns to process.",
+    "2 other discharges were already in progress on the ward."
+   ]
+  },
+  "D00209": {
+   "risk": 0.505,
+   "level": "Medium",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Insurance (TPA) cases need approval first and usually take about 4.1 hours."
+   ]
+  },
+  "D00210": {
+   "risk": 0.832,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Government-scheme cases need pre-authorisation and usually take about 4.1 hours."
+   ]
+  },
+  "D00211": {
+   "risk": 0.764,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Insurance (TPA) cases need approval first and usually take about 4.1 hours."
+   ]
+  },
+  "D00212": {
+   "risk": 0.073,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Nothing unusual about this discharge at the moment of advice."
+   ]
+  },
+  "D00213": {
+   "risk": 0.061,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "3 other discharges were already in progress on the ward."
+   ]
+  },
+  "D00214": {
+   "risk": 0.072,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Nothing unusual about this discharge at the moment of advice."
+   ]
+  },
+  "D00215": {
+   "risk": 0.064,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "4 other discharges were already in progress on the ward."
+   ]
+  },
+  "D00216": {
+   "risk": 0.262,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Advised after 2 pm, when billing and pharmacy queues are longer (about 3.0 hours).",
+    "Pharmacy has returns to process.",
+    "2 other discharges were already in progress on the ward."
+   ]
+  },
+  "D00217": {
+   "risk": 0.884,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Insurance (TPA) cases need approval first and usually take about 4.1 hours.",
+    "Advised after 2 pm, when billing and pharmacy queues are longer (about 3.0 hours)."
+   ]
+  },
+  "D00218": {
+   "risk": 0.054,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Nothing unusual about this discharge at the moment of advice."
+   ]
+  },
+  "D00219": {
+   "risk": 0.081,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Nothing unusual about this discharge at the moment of advice."
+   ]
+  },
+  "D00220": {
+   "risk": 0.935,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Cases with Suraksha Health TPA usually take about 5.5 hours in total."
+   ]
+  },
+  "D00221": {
+   "risk": 0.605,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Insurance (TPA) cases need approval first and usually take about 4.1 hours.",
+    "2 other discharges were already in progress on the ward."
+   ]
+  },
+  "D00222": {
+   "risk": 0.967,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Cases with Suraksha Health TPA usually take about 5.5 hours in total.",
+    "3 other discharges were already in progress on the ward."
+   ]
+  },
+  "D00223": {
+   "risk": 0.888,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Insurance (TPA) cases need approval first and usually take about 4.1 hours.",
+    "3 other discharges were already in progress on the ward."
+   ]
+  },
+  "D00224": {
+   "risk": 0.54,
+   "level": "Medium",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Government-scheme cases need pre-authorisation and usually take about 4.1 hours.",
+    "3 other discharges were already in progress on the ward."
+   ]
+  },
+  "D00225": {
+   "risk": 0.123,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Advised after 2 pm, when billing and pharmacy queues are longer (about 3.0 hours).",
+    "Pharmacy has returns to process.",
+    "2 other discharges were already in progress on the ward."
+   ]
+  },
+  "D00226": {
+   "risk": 0.893,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Government-scheme cases need pre-authorisation and usually take about 4.1 hours.",
+    "Pharmacy has 11 medicines to issue.",
+    "Advised after 2 pm, when billing and pharmacy queues are longer (about 3.0 hours)."
+   ]
+  },
+  "D00227": {
+   "risk": 0.161,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Pharmacy has 11 medicines to issue and returns to process.",
+    "Advised after 2 pm, when billing and pharmacy queues are longer (about 3.0 hours).",
+    "2 other discharges were already in progress on the ward."
+   ]
+  },
+  "D00228": {
+   "risk": 0.726,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Insurance (TPA) cases need approval first and usually take about 4.1 hours.",
+    "Weekend discharges run slower here (about 3.4 hours)."
+   ]
+  },
+  "D00229": {
+   "risk": 0.967,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Cases with Suraksha Health TPA usually take about 5.5 hours in total.",
+    "Weekend discharges run slower here (about 3.4 hours)."
+   ]
+  },
+  "D00230": {
+   "risk": 0.061,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Weekend discharges run slower here (about 3.4 hours)."
+   ]
+  },
+  "D00231": {
+   "risk": 0.926,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Government-scheme cases need pre-authorisation and usually take about 4.1 hours.",
+    "Advised after 2 pm, when billing and pharmacy queues are longer (about 3.0 hours).",
+    "Weekend discharges run slower here (about 3.4 hours)."
+   ]
+  },
+  "D00232": {
+   "risk": 0.085,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Weekend discharges run slower here (about 3.4 hours).",
+    "Pharmacy has 9 medicines to issue."
+   ]
+  },
+  "D00233": {
+   "risk": 0.082,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Weekend discharges run slower here (about 3.4 hours)."
+   ]
+  },
+  "D00234": {
+   "risk": 0.09,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Weekend discharges run slower here (about 3.4 hours)."
+   ]
+  },
+  "D00235": {
+   "risk": 0.188,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Weekend discharges run slower here (about 3.4 hours).",
+    "Advised after 2 pm, when billing and pharmacy queues are longer (about 3.0 hours)."
+   ]
+  },
+  "D00236": {
+   "risk": 0.97,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Insurance (TPA) cases need approval first and usually take about 4.1 hours.",
+    "Advised after 2 pm, when billing and pharmacy queues are longer (about 3.0 hours).",
+    "Weekend discharges run slower here (about 3.4 hours)."
+   ]
+  },
+  "D00237": {
+   "risk": 0.671,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Government-scheme cases need pre-authorisation and usually take about 4.1 hours."
+   ]
+  },
+  "D00238": {
+   "risk": 0.867,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Insurance (TPA) cases need approval first and usually take about 4.1 hours.",
+    "Pharmacy has returns to process."
+   ]
+  },
+  "D00239": {
+   "risk": 0.173,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Advised after 2 pm, when billing and pharmacy queues are longer (about 3.0 hours).",
+    "Pharmacy has returns to process."
+   ]
+  },
+  "D00240": {
+   "risk": 0.142,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Advised after 2 pm, when billing and pharmacy queues are longer (about 3.0 hours)."
+   ]
+  },
+  "D00241": {
+   "risk": 0.202,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Advised after 2 pm, when billing and pharmacy queues are longer (about 3.0 hours).",
+    "Pharmacy has returns to process.",
+    "2 other discharges were already in progress on the ward."
+   ]
+  },
+  "D00242": {
+   "risk": 0.054,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Nothing unusual about this discharge at the moment of advice."
+   ]
+  },
+  "D00243": {
+   "risk": 0.034,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Nothing unusual about this discharge at the moment of advice."
+   ]
+  },
+  "D00244": {
+   "risk": 0.081,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Nothing unusual about this discharge at the moment of advice."
+   ]
+  },
+  "D00245": {
+   "risk": 0.846,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Insurance (TPA) cases need approval first and usually take about 4.1 hours.",
+    "2 other discharges were already in progress on the ward.",
+    "Pharmacy has 10 medicines to issue."
+   ]
+  },
+  "D00246": {
+   "risk": 0.77,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Insurance (TPA) cases need approval first and usually take about 4.1 hours.",
+    "3 other discharges were already in progress on the ward."
+   ]
+  },
+  "D00247": {
+   "risk": 0.06,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "4 other discharges were already in progress on the ward."
+   ]
+  },
+  "D00248": {
+   "risk": 0.835,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Government-scheme cases need pre-authorisation and usually take about 4.1 hours.",
+    "Pharmacy has 9 medicines to issue and returns to process.",
+    "5 other discharges were already in progress on the ward."
+   ]
+  },
+  "D00249": {
+   "risk": 0.768,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Insurance (TPA) cases need approval first and usually take about 4.1 hours.",
+    "4 other discharges were already in progress on the ward."
+   ]
+  },
+  "D00250": {
+   "risk": 0.821,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Government-scheme cases need pre-authorisation and usually take about 4.1 hours.",
+    "Pharmacy has 13 medicines to issue and returns to process.",
+    "5 other discharges were already in progress on the ward."
+   ]
+  },
+  "D00251": {
+   "risk": 0.142,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Advised after 2 pm, when billing and pharmacy queues are longer (about 3.0 hours).",
+    "3 other discharges were already in progress on the ward."
+   ]
+  },
+  "D00252": {
+   "risk": 0.752,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Government-scheme cases need pre-authorisation and usually take about 4.1 hours.",
+    "2 other discharges were already in progress on the ward."
+   ]
+  },
+  "D00253": {
+   "risk": 0.914,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Cases with Suraksha Health TPA usually take about 5.5 hours in total."
+   ]
+  },
+  "D00254": {
+   "risk": 0.076,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Nothing unusual about this discharge at the moment of advice."
+   ]
+  },
+  "D00255": {
+   "risk": 0.099,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "2 other discharges were already in progress on the ward.",
+    "Pharmacy has 11 medicines to issue."
+   ]
+  },
+  "D00256": {
+   "risk": 0.686,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Government-scheme cases need pre-authorisation and usually take about 4.1 hours.",
+    "3 other discharges were already in progress on the ward."
+   ]
+  },
+  "D00257": {
+   "risk": 0.868,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Cases with Suraksha Health TPA usually take about 5.5 hours in total.",
+    "4 other discharges were already in progress on the ward."
+   ]
+  },
+  "D00258": {
+   "risk": 0.122,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "3 other discharges were already in progress on the ward.",
+    "Advised after 2 pm, when billing and pharmacy queues are longer (about 3.0 hours)."
+   ]
+  },
+  "D00259": {
+   "risk": 0.778,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Government-scheme cases need pre-authorisation and usually take about 4.1 hours.",
+    "Pharmacy has returns to process."
+   ]
+  },
+  "D00260": {
+   "risk": 0.043,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Nothing unusual about this discharge at the moment of advice."
+   ]
+  },
+  "D00261": {
+   "risk": 0.056,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Nothing unusual about this discharge at the moment of advice."
+   ]
+  },
+  "D00262": {
+   "risk": 0.108,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "3 other discharges were already in progress on the ward.",
+    "Pharmacy has 11 medicines to issue."
+   ]
+  },
+  "D00263": {
+   "risk": 0.966,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Cases with Suraksha Health TPA usually take about 5.5 hours in total.",
+    "4 other discharges were already in progress on the ward."
+   ]
+  },
+  "D00264": {
+   "risk": 0.073,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Nothing unusual about this discharge at the moment of advice."
+   ]
+  },
+  "D00265": {
+   "risk": 0.863,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Insurance (TPA) cases need approval first and usually take about 4.1 hours.",
+    "Advised after 2 pm, when billing and pharmacy queues are longer (about 3.0 hours)."
+   ]
+  },
+  "D00266": {
+   "risk": 0.074,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Advised after 2 pm, when billing and pharmacy queues are longer (about 3.0 hours)."
+   ]
+  },
+  "D00267": {
+   "risk": 0.71,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Insurance (TPA) cases need approval first and usually take about 4.1 hours.",
+    "Pharmacy has 9 medicines to issue and returns to process."
+   ]
+  },
+  "D00268": {
+   "risk": 0.051,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Nothing unusual about this discharge at the moment of advice."
+   ]
+  },
+  "D00269": {
+   "risk": 0.832,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Insurance (TPA) cases need approval first and usually take about 4.1 hours.",
+    "2 other discharges were already in progress on the ward."
+   ]
+  },
+  "D00270": {
+   "risk": 0.11,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "3 other discharges were already in progress on the ward.",
+    "Pharmacy has returns to process."
+   ]
+  },
+  "D00271": {
+   "risk": 0.806,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Insurance (TPA) cases need approval first and usually take about 4.1 hours.",
+    "4 other discharges were already in progress on the ward."
+   ]
+  },
+  "D00272": {
+   "risk": 0.052,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Nothing unusual about this discharge at the moment of advice."
+   ]
+  },
+  "D00273": {
+   "risk": 0.848,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Insurance (TPA) cases need approval first and usually take about 4.1 hours.",
+    "6 other discharges were already in progress on the ward.",
+    "Pharmacy has 9 medicines to issue."
+   ]
+  },
+  "D00274": {
+   "risk": 0.303,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "4 other discharges were already in progress on the ward.",
+    "Advised after 2 pm, when billing and pharmacy queues are longer (about 3.0 hours).",
+    "Pharmacy has 15 medicines to issue."
+   ]
+  },
+  "D00275": {
+   "risk": 0.848,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Insurance (TPA) cases need approval first and usually take about 4.1 hours.",
+    "5 other discharges were already in progress on the ward.",
+    "Advised after 2 pm, when billing and pharmacy queues are longer (about 3.0 hours)."
+   ]
+  },
+  "D00276": {
+   "risk": 0.332,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Pharmacy has 14 medicines to issue and returns to process.",
+    "5 other discharges were already in progress on the ward.",
+    "Advised after 2 pm, when billing and pharmacy queues are longer (about 3.0 hours)."
+   ]
+  },
+  "D00277": {
+   "risk": 0.103,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Weekend discharges run slower here (about 3.4 hours).",
+    "Pharmacy has returns to process."
+   ]
+  },
+  "D00278": {
+   "risk": 0.535,
+   "level": "Medium",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Insurance (TPA) cases need approval first and usually take about 4.1 hours.",
+    "Weekend discharges run slower here (about 3.4 hours)."
+   ]
+  },
+  "D00279": {
+   "risk": 0.172,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Pharmacy has returns to process.",
+    "Weekend discharges run slower here (about 3.4 hours)."
+   ]
+  },
+  "D00280": {
+   "risk": 0.278,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Advised after 2 pm, when billing and pharmacy queues are longer (about 3.0 hours).",
+    "Weekend discharges run slower here (about 3.4 hours).",
+    "Pharmacy has returns to process."
+   ]
+  },
+  "D00281": {
+   "risk": 0.935,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Cases with Suraksha Health TPA usually take about 5.5 hours in total.",
+    "Weekend discharges run slower here (about 3.4 hours)."
+   ]
+  },
+  "D00282": {
+   "risk": 0.765,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Government-scheme cases need pre-authorisation and usually take about 4.1 hours.",
+    "Pharmacy has 10 medicines to issue and returns to process.",
+    "Weekend discharges run slower here (about 3.4 hours)."
+   ]
+  },
+  "D00283": {
+   "risk": 0.768,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Insurance (TPA) cases need approval first and usually take about 4.1 hours.",
+    "2 other discharges were already in progress on the ward.",
+    "Weekend discharges run slower here (about 3.4 hours)."
+   ]
+  },
+  "D00284": {
+   "risk": 0.097,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Weekend discharges run slower here (about 3.4 hours).",
+    "3 other discharges were already in progress on the ward."
+   ]
+  },
+  "D00285": {
+   "risk": 0.574,
+   "level": "Medium",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Weekend discharges run slower here (about 3.4 hours).",
+    "Advised after 2 pm, when billing and pharmacy queues are longer (about 3.0 hours).",
+    "3 other discharges were already in progress on the ward."
+   ]
+  },
+  "D00286": {
+   "risk": 0.103,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Pharmacy has returns to process."
+   ]
+  },
+  "D00287": {
+   "risk": 0.717,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Government-scheme cases need pre-authorisation and usually take about 4.1 hours."
+   ]
+  },
+  "D00288": {
+   "risk": 0.879,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Cases with Suraksha Health TPA usually take about 5.5 hours in total."
+   ]
+  },
+  "D00289": {
+   "risk": 0.912,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Government-scheme cases need pre-authorisation and usually take about 4.1 hours.",
+    "Pharmacy has 9 medicines to issue and returns to process.",
+    "2 other discharges were already in progress on the ward."
+   ]
+  },
+  "D00290": {
+   "risk": 0.114,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "3 other discharges were already in progress on the ward."
+   ]
+  },
+  "D00291": {
+   "risk": 0.877,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Government-scheme cases need pre-authorisation and usually take about 4.1 hours.",
+    "Advised after 2 pm, when billing and pharmacy queues are longer (about 3.0 hours).",
+    "2 other discharges were already in progress on the ward."
+   ]
+  },
+  "D00292": {
+   "risk": 0.231,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "3 other discharges were already in progress on the ward.",
+    "Advised after 2 pm, when billing and pharmacy queues are longer (about 3.0 hours)."
+   ]
+  },
+  "D00293": {
+   "risk": 0.585,
+   "level": "Medium",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Government-scheme cases need pre-authorisation and usually take about 4.1 hours.",
+    "Pharmacy has returns to process."
+   ]
+  },
+  "D00294": {
+   "risk": 0.038,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Nothing unusual about this discharge at the moment of advice."
+   ]
+  },
+  "D00295": {
+   "risk": 0.846,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Insurance (TPA) cases need approval first and usually take about 4.1 hours.",
+    "2 other discharges were already in progress on the ward."
+   ]
+  },
+  "D00296": {
+   "risk": 0.847,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Insurance (TPA) cases need approval first and usually take about 4.1 hours.",
+    "3 other discharges were already in progress on the ward."
+   ]
+  },
+  "D00297": {
+   "risk": 0.09,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "4 other discharges were already in progress on the ward.",
+    "Pharmacy has returns to process."
+   ]
+  },
+  "D00298": {
+   "risk": 0.547,
+   "level": "Medium",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Government-scheme cases need pre-authorisation and usually take about 4.1 hours.",
+    "3 other discharges were already in progress on the ward."
+   ]
+  },
+  "D00299": {
+   "risk": 0.852,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Insurance (TPA) cases need approval first and usually take about 4.1 hours.",
+    "Advised after 2 pm, when billing and pharmacy queues are longer (about 3.0 hours)."
+   ]
+  },
+  "D00300": {
+   "risk": 0.148,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Pharmacy has 16 medicines to issue and returns to process.",
+    "2 other discharges were already in progress on the ward."
+   ]
+  },
+  "D00301": {
+   "risk": 0.033,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Nothing unusual about this discharge at the moment of advice."
+   ]
+  },
+  "D00302": {
+   "risk": 0.053,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Nothing unusual about this discharge at the moment of advice."
+   ]
+  },
+  "D00303": {
+   "risk": 0.047,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Nothing unusual about this discharge at the moment of advice."
+   ]
+  },
+  "D00304": {
+   "risk": 0.918,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Cases with Suraksha Health TPA usually take about 5.5 hours in total.",
+    "2 other discharges were already in progress on the ward."
+   ]
+  },
+  "D00305": {
+   "risk": 0.835,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Government-scheme cases need pre-authorisation and usually take about 4.1 hours.",
+    "Pharmacy has 9 medicines to issue.",
+    "3 other discharges were already in progress on the ward."
+   ]
+  },
+  "D00306": {
+   "risk": 0.05,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "3 other discharges were already in progress on the ward."
+   ]
+  },
+  "D00307": {
+   "risk": 0.905,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Government-scheme cases need pre-authorisation and usually take about 4.1 hours.",
+    "3 other discharges were already in progress on the ward.",
+    "Advised after 2 pm, when billing and pharmacy queues are longer (about 3.0 hours)."
+   ]
+  },
+  "D00308": {
+   "risk": 0.208,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Advised after 2 pm, when billing and pharmacy queues are longer (about 3.0 hours).",
+    "2 other discharges were already in progress on the ward."
+   ]
+  },
+  "D00309": {
+   "risk": 0.938,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Insurance (TPA) cases need approval first and usually take about 4.1 hours.",
+    "3 other discharges were already in progress on the ward.",
+    "Advised after 2 pm, when billing and pharmacy queues are longer (about 3.0 hours)."
+   ]
+  },
+  "D00310": {
+   "risk": 0.257,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "4 other discharges were already in progress on the ward.",
+    "Pharmacy has returns to process.",
+    "Advised after 2 pm, when billing and pharmacy queues are longer (about 3.0 hours)."
+   ]
+  },
+  "D00311": {
+   "risk": 0.858,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Government-scheme cases need pre-authorisation and usually take about 4.1 hours.",
+    "Pharmacy has 9 medicines to issue."
+   ]
+  },
+  "D00312": {
+   "risk": 0.597,
+   "level": "Medium",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Insurance (TPA) cases need approval first and usually take about 4.1 hours."
+   ]
+  },
+  "D00313": {
+   "risk": 0.85,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Insurance (TPA) cases need approval first and usually take about 4.1 hours.",
+    "2 other discharges were already in progress on the ward.",
+    "Pharmacy has 9 medicines to issue."
+   ]
+  },
+  "D00314": {
+   "risk": 0.566,
+   "level": "Medium",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Government-scheme cases need pre-authorisation and usually take about 4.1 hours.",
+    "3 other discharges were already in progress on the ward."
+   ]
+  },
+  "D00315": {
+   "risk": 0.882,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Government-scheme cases need pre-authorisation and usually take about 4.1 hours.",
+    "4 other discharges were already in progress on the ward.",
+    "Pharmacy has returns to process."
+   ]
+  },
+  "D00316": {
+   "risk": 0.85,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Government-scheme cases need pre-authorisation and usually take about 4.1 hours.",
+    "5 other discharges were already in progress on the ward."
+   ]
+  },
+  "D00317": {
+   "risk": 0.047,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Nothing unusual about this discharge at the moment of advice."
+   ]
+  },
+  "D00318": {
+   "risk": 0.122,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Pharmacy has 9 medicines to issue."
+   ]
+  },
+  "D00319": {
+   "risk": 0.816,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Government-scheme cases need pre-authorisation and usually take about 4.1 hours.",
+    "Advised after 2 pm, when billing and pharmacy queues are longer (about 3.0 hours).",
+    "2 other discharges were already in progress on the ward."
+   ]
+  },
+  "D00320": {
+   "risk": 0.065,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Advised after 2 pm, when billing and pharmacy queues are longer (about 3.0 hours)."
+   ]
+  },
+  "D00321": {
+   "risk": 0.051,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Nothing unusual about this discharge at the moment of advice."
+   ]
+  },
+  "D00322": {
+   "risk": 0.821,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Government-scheme cases need pre-authorisation and usually take about 4.1 hours."
+   ]
+  },
+  "D00323": {
+   "risk": 0.677,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Insurance (TPA) cases need approval first and usually take about 4.1 hours.",
+    "2 other discharges were already in progress on the ward."
+   ]
+  },
+  "D00324": {
+   "risk": 0.952,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Cases with Suraksha Health TPA usually take about 5.5 hours in total.",
+    "3 other discharges were already in progress on the ward."
+   ]
+  },
+  "D00325": {
+   "risk": 0.084,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "4 other discharges were already in progress on the ward.",
+    "Pharmacy has 9 medicines to issue."
+   ]
+  },
+  "D00326": {
+   "risk": 0.061,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "4 other discharges were already in progress on the ward."
+   ]
+  },
+  "D00327": {
+   "risk": 0.075,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "5 other discharges were already in progress on the ward."
+   ]
+  },
+  "D00328": {
+   "risk": 0.165,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Pharmacy has returns to process.",
+    "Advised after 2 pm, when billing and pharmacy queues are longer (about 3.0 hours).",
+    "2 other discharges were already in progress on the ward."
+   ]
+  },
+  "D00329": {
+   "risk": 0.727,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Government-scheme cases need pre-authorisation and usually take about 4.1 hours.",
+    "Advised after 2 pm, when billing and pharmacy queues are longer (about 3.0 hours).",
+    "2 other discharges were already in progress on the ward."
+   ]
+  },
+  "D00330": {
+   "risk": 0.071,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Weekend discharges run slower here (about 3.4 hours)."
+   ]
+  },
+  "D00331": {
+   "risk": 0.098,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Weekend discharges run slower here (about 3.4 hours)."
+   ]
+  },
+  "D00332": {
+   "risk": 0.912,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Insurance (TPA) cases need approval first and usually take about 4.1 hours.",
+    "2 other discharges were already in progress on the ward.",
+    "Weekend discharges run slower here (about 3.4 hours)."
+   ]
+  },
+  "D00333": {
+   "risk": 0.843,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Government-scheme cases need pre-authorisation and usually take about 4.1 hours.",
+    "Weekend discharges run slower here (about 3.4 hours).",
+    "2 other discharges were already in progress on the ward."
+   ]
+  },
+  "D00334": {
+   "risk": 0.884,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Government-scheme cases need pre-authorisation and usually take about 4.1 hours.",
+    "Weekend discharges run slower here (about 3.4 hours).",
+    "Pharmacy has 11 medicines to issue."
+   ]
+  },
+  "D00335": {
+   "risk": 0.871,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Government-scheme cases need pre-authorisation and usually take about 4.1 hours.",
+    "Pharmacy has 11 medicines to issue and returns to process.",
+    "Weekend discharges run slower here (about 3.4 hours)."
+   ]
+  },
+  "D00336": {
+   "risk": 0.827,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Government-scheme cases need pre-authorisation and usually take about 4.1 hours.",
+    "Weekend discharges run slower here (about 3.4 hours)."
+   ]
+  },
+  "D00337": {
+   "risk": 0.276,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Advised after 2 pm, when billing and pharmacy queues are longer (about 3.0 hours).",
+    "Weekend discharges run slower here (about 3.4 hours).",
+    "Pharmacy has returns to process."
+   ]
+  },
+  "D00338": {
+   "risk": 0.435,
+   "level": "Medium",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Weekend discharges run slower here (about 3.4 hours).",
+    "Advised after 2 pm, when billing and pharmacy queues are longer (about 3.0 hours).",
+    "Pharmacy has returns to process."
+   ]
+  },
+  "D00339": {
+   "risk": 0.749,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Government-scheme cases need pre-authorisation and usually take about 4.1 hours."
+   ]
+  },
+  "D00340": {
+   "risk": 0.121,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Nothing unusual about this discharge at the moment of advice."
+   ]
+  },
+  "D00341": {
+   "risk": 0.159,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Pharmacy has returns to process.",
+    "2 other discharges were already in progress on the ward."
+   ]
+  },
+  "D00342": {
+   "risk": 0.769,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Insurance (TPA) cases need approval first and usually take about 4.1 hours.",
+    "3 other discharges were already in progress on the ward."
+   ]
+  },
+  "D00343": {
+   "risk": 0.072,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "3 other discharges were already in progress on the ward."
+   ]
+  },
+  "D00344": {
+   "risk": 0.492,
+   "level": "Medium",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Insurance (TPA) cases need approval first and usually take about 4.1 hours.",
+    "3 other discharges were already in progress on the ward."
+   ]
+  },
+  "D00345": {
+   "risk": 0.087,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "4 other discharges were already in progress on the ward."
+   ]
+  },
+  "D00346": {
+   "risk": 0.962,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Insurance (TPA) cases need approval first and usually take about 4.1 hours.",
+    "4 other discharges were already in progress on the ward.",
+    "Pharmacy has 10 medicines to issue and returns to process."
+   ]
+  },
+  "D00347": {
+   "risk": 0.199,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "5 other discharges were already in progress on the ward.",
+    "Pharmacy has returns to process."
+   ]
+  },
+  "D00348": {
+   "risk": 0.168,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Advised after 2 pm, when billing and pharmacy queues are longer (about 3.0 hours).",
+    "Pharmacy has returns to process."
+   ]
+  },
+  "D00349": {
+   "risk": 0.338,
+   "level": "Low",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Insurance (TPA) cases need approval first and usually take about 4.1 hours."
+   ]
+  },
+  "D00350": {
+   "risk": 0.066,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Nothing unusual about this discharge at the moment of advice."
+   ]
+  },
+  "D00351": {
+   "risk": 0.903,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Cases with Suraksha Health TPA usually take about 5.5 hours in total.",
+    "2 other discharges were already in progress on the ward."
+   ]
+  },
+  "D00352": {
+   "risk": 0.061,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Nothing unusual about this discharge at the moment of advice."
+   ]
+  },
+  "D00353": {
+   "risk": 0.024,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Nothing unusual about this discharge at the moment of advice."
+   ]
+  },
+  "D00354": {
+   "risk": 0.847,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Government-scheme cases need pre-authorisation and usually take about 4.1 hours.",
+    "Advised after 2 pm, when billing and pharmacy queues are longer (about 3.0 hours).",
+    "2 other discharges were already in progress on the ward."
+   ]
+  },
+  "D00355": {
+   "risk": 0.861,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Government-scheme cases need pre-authorisation and usually take about 4.1 hours.",
+    "Advised after 2 pm, when billing and pharmacy queues are longer (about 3.0 hours).",
+    "3 other discharges were already in progress on the ward."
+   ]
+  },
+  "D00356": {
+   "risk": 0.474,
+   "level": "Medium",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Government-scheme cases need pre-authorisation and usually take about 4.1 hours."
+   ]
+  },
+  "D00357": {
+   "risk": 0.079,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Pharmacy has returns to process."
+   ]
+  },
+  "D00358": {
+   "risk": 0.056,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Nothing unusual about this discharge at the moment of advice."
+   ]
+  },
+  "D00359": {
+   "risk": 0.162,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "3 other discharges were already in progress on the ward.",
+    "Pharmacy has 11 medicines to issue."
+   ]
+  },
+  "D00360": {
+   "risk": 0.176,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "4 other discharges were already in progress on the ward.",
+    "Pharmacy has returns to process."
+   ]
+  },
+  "D00361": {
+   "risk": 0.211,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Advised after 2 pm, when billing and pharmacy queues are longer (about 3.0 hours).",
+    "Pharmacy has 10 medicines to issue.",
+    "3 other discharges were already in progress on the ward."
+   ]
+  },
+  "D00362": {
+   "risk": 0.052,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Nothing unusual about this discharge at the moment of advice."
+   ]
+  },
+  "D00363": {
+   "risk": 0.791,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Government-scheme cases need pre-authorisation and usually take about 4.1 hours."
+   ]
+  },
+  "D00364": {
+   "risk": 0.061,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Nothing unusual about this discharge at the moment of advice."
+   ]
+  },
+  "D00365": {
+   "risk": 0.512,
+   "level": "Medium",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Government-scheme cases need pre-authorisation and usually take about 4.1 hours.",
+    "2 other discharges were already in progress on the ward."
+   ]
+  },
+  "D00366": {
+   "risk": 0.072,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Nothing unusual about this discharge at the moment of advice."
+   ]
+  },
+  "D00367": {
+   "risk": 0.895,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Insurance (TPA) cases need approval first and usually take about 4.1 hours.",
+    "4 other discharges were already in progress on the ward.",
+    "Pharmacy has 12 medicines to issue."
+   ]
+  },
+  "D00368": {
+   "risk": 0.094,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "5 other discharges were already in progress on the ward."
+   ]
+  },
+  "D00369": {
+   "risk": 0.557,
+   "level": "Medium",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Government-scheme cases need pre-authorisation and usually take about 4.1 hours.",
+    "5 other discharges were already in progress on the ward."
+   ]
+  },
+  "D00370": {
+   "risk": 0.099,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Advised after 2 pm, when billing and pharmacy queues are longer (about 3.0 hours).",
+    "2 other discharges were already in progress on the ward."
+   ]
+  },
+  "D00371": {
+   "risk": 0.547,
+   "level": "Medium",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Insurance (TPA) cases need approval first and usually take about 4.1 hours.",
+    "Advised after 2 pm, when billing and pharmacy queues are longer (about 3.0 hours)."
+   ]
+  },
+  "D00372": {
+   "risk": 0.054,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Nothing unusual about this discharge at the moment of advice."
+   ]
+  },
+  "D00373": {
+   "risk": 0.715,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Insurance (TPA) cases need approval first and usually take about 4.1 hours."
+   ]
+  },
+  "D00374": {
+   "risk": 0.129,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Nothing unusual about this discharge at the moment of advice."
+   ]
+  },
+  "D00375": {
+   "risk": 0.169,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "3 other discharges were already in progress on the ward.",
+    "Pharmacy has returns to process."
+   ]
+  },
+  "D00376": {
+   "risk": 0.1,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "4 other discharges were already in progress on the ward."
+   ]
+  },
+  "D00377": {
+   "risk": 0.085,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "3 other discharges were already in progress on the ward."
+   ]
+  },
+  "D00378": {
+   "risk": 0.04,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Nothing unusual about this discharge at the moment of advice."
+   ]
+  },
+  "D00379": {
+   "risk": 0.831,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Government-scheme cases need pre-authorisation and usually take about 4.1 hours.",
+    "3 other discharges were already in progress on the ward.",
+    "Pharmacy has returns to process."
+   ]
+  },
+  "D00380": {
+   "risk": 0.726,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Insurance (TPA) cases need approval first and usually take about 4.1 hours.",
+    "3 other discharges were already in progress on the ward.",
+    "Advised after 2 pm, when billing and pharmacy queues are longer (about 3.0 hours)."
+   ]
+  },
+  "D00381": {
+   "risk": 0.127,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Advised after 2 pm, when billing and pharmacy queues are longer (about 3.0 hours)."
+   ]
+  },
+  "D00382": {
+   "risk": 0.158,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Weekend discharges run slower here (about 3.4 hours).",
+    "Pharmacy has 12 medicines to issue."
+   ]
+  },
+  "D00383": {
+   "risk": 0.965,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Cases with Suraksha Health TPA usually take about 5.5 hours in total.",
+    "Weekend discharges run slower here (about 3.4 hours)."
+   ]
+  },
+  "D00384": {
+   "risk": 0.843,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Government-scheme cases need pre-authorisation and usually take about 4.1 hours.",
+    "Weekend discharges run slower here (about 3.4 hours).",
+    "2 other discharges were already in progress on the ward."
+   ]
+  },
+  "D00385": {
+   "risk": 0.101,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Weekend discharges run slower here (about 3.4 hours)."
+   ]
+  },
+  "D00386": {
+   "risk": 0.731,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Government-scheme cases need pre-authorisation and usually take about 4.1 hours.",
+    "Advised after 2 pm, when billing and pharmacy queues are longer (about 3.0 hours).",
+    "Weekend discharges run slower here (about 3.4 hours)."
+   ]
+  },
+  "D00387": {
+   "risk": 0.179,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Weekend discharges run slower here (about 3.4 hours).",
+    "Advised after 2 pm, when billing and pharmacy queues are longer (about 3.0 hours).",
+    "Pharmacy has returns to process."
+   ]
+  },
+  "D00388": {
+   "risk": 0.075,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Weekend discharges run slower here (about 3.4 hours)."
+   ]
+  },
+  "D00389": {
+   "risk": 0.108,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Weekend discharges run slower here (about 3.4 hours)."
+   ]
+  },
+  "D00390": {
+   "risk": 0.086,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Weekend discharges run slower here (about 3.4 hours)."
+   ]
+  },
+  "D00391": {
+   "risk": 0.852,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Insurance (TPA) cases need approval first and usually take about 4.1 hours.",
+    "2 other discharges were already in progress on the ward.",
+    "Weekend discharges run slower here (about 3.4 hours)."
+   ]
+  },
+  "D00392": {
+   "risk": 0.133,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Weekend discharges run slower here (about 3.4 hours).",
+    "3 other discharges were already in progress on the ward."
+   ]
+  },
+  "D00393": {
+   "risk": 0.492,
+   "level": "Medium",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Advised after 2 pm, when billing and pharmacy queues are longer (about 3.0 hours).",
+    "Weekend discharges run slower here (about 3.4 hours).",
+    "Pharmacy has returns to process."
+   ]
+  },
+  "D00394": {
+   "risk": 0.178,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Pharmacy has returns to process."
+   ]
+  },
+  "D00395": {
+   "risk": 0.092,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Nothing unusual about this discharge at the moment of advice."
+   ]
+  },
+  "D00396": {
+   "risk": 0.14,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Pharmacy has returns to process."
+   ]
+  },
+  "D00397": {
+   "risk": 0.044,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Nothing unusual about this discharge at the moment of advice."
+   ]
+  },
+  "D00398": {
+   "risk": 0.982,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Cases with Suraksha Health TPA usually take about 5.5 hours in total.",
+    "2 other discharges were already in progress on the ward."
+   ]
+  },
+  "D00399": {
+   "risk": 0.171,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Advised after 2 pm, when billing and pharmacy queues are longer (about 3.0 hours).",
+    "3 other discharges were already in progress on the ward."
+   ]
+  },
+  "D00400": {
+   "risk": 0.064,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Nothing unusual about this discharge at the moment of advice."
+   ]
+  },
+  "D00401": {
+   "risk": 0.94,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Cases with Suraksha Health TPA usually take about 5.5 hours in total."
+   ]
+  },
+  "D00402": {
+   "risk": 0.116,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Pharmacy has returns to process.",
+    "2 other discharges were already in progress on the ward."
+   ]
+  },
+  "D00403": {
+   "risk": 0.743,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Insurance (TPA) cases need approval first and usually take about 4.1 hours.",
+    "2 other discharges were already in progress on the ward."
+   ]
+  },
+  "D00404": {
+   "risk": 0.839,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Insurance (TPA) cases need approval first and usually take about 4.1 hours.",
+    "2 other discharges were already in progress on the ward."
+   ]
+  },
+  "D00405": {
+   "risk": 0.115,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "3 other discharges were already in progress on the ward.",
+    "Pharmacy has returns to process."
+   ]
+  },
+  "D00406": {
+   "risk": 0.785,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Government-scheme cases need pre-authorisation and usually take about 4.1 hours.",
+    "Pharmacy has 11 medicines to issue and returns to process.",
+    "4 other discharges were already in progress on the ward."
+   ]
+  },
+  "D00407": {
+   "risk": 0.678,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Insurance (TPA) cases need approval first and usually take about 4.1 hours.",
+    "3 other discharges were already in progress on the ward."
+   ]
+  },
+  "D00408": {
+   "risk": 0.108,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Pharmacy has 10 medicines to issue and returns to process.",
+    "4 other discharges were already in progress on the ward."
+   ]
+  },
+  "D00409": {
+   "risk": 0.121,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "5 other discharges were already in progress on the ward.",
+    "Pharmacy has returns to process."
+   ]
+  },
+  "D00410": {
+   "risk": 0.745,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Government-scheme cases need pre-authorisation and usually take about 4.1 hours.",
+    "Pharmacy has returns to process."
+   ]
+  },
+  "D00411": {
+   "risk": 0.086,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Nothing unusual about this discharge at the moment of advice."
+   ]
+  },
+  "D00412": {
+   "risk": 0.656,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Government-scheme cases need pre-authorisation and usually take about 4.1 hours.",
+    "2 other discharges were already in progress on the ward."
+   ]
+  },
+  "D00413": {
+   "risk": 0.122,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "3 other discharges were already in progress on the ward.",
+    "Pharmacy has returns to process."
+   ]
+  },
+  "D00414": {
+   "risk": 0.777,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Government-scheme cases need pre-authorisation and usually take about 4.1 hours.",
+    "3 other discharges were already in progress on the ward."
+   ]
+  },
+  "D00415": {
+   "risk": 0.06,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "4 other discharges were already in progress on the ward."
+   ]
+  },
+  "D00416": {
+   "risk": 0.547,
+   "level": "Medium",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Insurance (TPA) cases need approval first and usually take about 4.1 hours.",
+    "5 other discharges were already in progress on the ward."
+   ]
+  },
+  "D00417": {
+   "risk": 0.119,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Pharmacy has 10 medicines to issue and returns to process."
+   ]
+  },
+  "D00418": {
+   "risk": 0.089,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Nothing unusual about this discharge at the moment of advice."
+   ]
+  },
+  "D00419": {
+   "risk": 0.835,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Insurance (TPA) cases need approval first and usually take about 4.1 hours.",
+    "Pharmacy has 10 medicines to issue."
+   ]
+  },
+  "D00420": {
+   "risk": 0.957,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Cases with Suraksha Health TPA usually take about 5.5 hours in total.",
+    "2 other discharges were already in progress on the ward."
+   ]
+  },
+  "D00421": {
+   "risk": 0.088,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "3 other discharges were already in progress on the ward."
+   ]
+  },
+  "D00422": {
+   "risk": 0.305,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Advised after 2 pm, when billing and pharmacy queues are longer (about 3.0 hours).",
+    "Pharmacy has 9 medicines to issue.",
+    "2 other discharges were already in progress on the ward."
+   ]
+  },
+  "D00423": {
+   "risk": 0.858,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Insurance (TPA) cases need approval first and usually take about 4.1 hours.",
+    "3 other discharges were already in progress on the ward.",
+    "Advised after 2 pm, when billing and pharmacy queues are longer (about 3.0 hours)."
+   ]
+  },
+  "D00424": {
+   "risk": 0.825,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Insurance (TPA) cases need approval first and usually take about 4.1 hours.",
+    "Pharmacy has 13 medicines to issue and returns to process."
+   ]
+  },
+  "D00425": {
+   "risk": 0.063,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Nothing unusual about this discharge at the moment of advice."
+   ]
+  },
+  "D00426": {
+   "risk": 0.066,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Nothing unusual about this discharge at the moment of advice."
+   ]
+  },
+  "D00427": {
+   "risk": 0.956,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Cases with Suraksha Health TPA usually take about 5.5 hours in total.",
+    "3 other discharges were already in progress on the ward."
+   ]
+  },
+  "D00428": {
+   "risk": 0.094,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "4 other discharges were already in progress on the ward."
+   ]
+  },
+  "D00429": {
+   "risk": 0.948,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Cases with Suraksha Health TPA usually take about 5.5 hours in total.",
+    "2 other discharges were already in progress on the ward."
+   ]
+  },
+  "D00430": {
+   "risk": 0.063,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Nothing unusual about this discharge at the moment of advice."
+   ]
+  },
+  "D00431": {
+   "risk": 0.085,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "4 other discharges were already in progress on the ward.",
+    "Pharmacy has 9 medicines to issue."
+   ]
+  },
+  "D00432": {
+   "risk": 0.846,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Insurance (TPA) cases need approval first and usually take about 4.1 hours.",
+    "4 other discharges were already in progress on the ward.",
+    "Advised after 2 pm, when billing and pharmacy queues are longer (about 3.0 hours)."
+   ]
+  },
+  "D00433": {
+   "risk": 0.062,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Nothing unusual about this discharge at the moment of advice."
+   ]
+  },
+  "D00434": {
+   "risk": 0.77,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Insurance (TPA) cases need approval first and usually take about 4.1 hours.",
+    "Weekend discharges run slower here (about 3.4 hours).",
+    "Pharmacy has 10 medicines to issue and returns to process."
+   ]
+  },
+  "D00435": {
+   "risk": 0.971,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Cases with Suraksha Health TPA usually take about 5.5 hours in total.",
+    "Weekend discharges run slower here (about 3.4 hours)."
+   ]
+  },
+  "D00436": {
+   "risk": 0.182,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Advised after 2 pm, when billing and pharmacy queues are longer (about 3.0 hours).",
+    "Weekend discharges run slower here (about 3.4 hours).",
+    "Pharmacy has returns to process."
+   ]
+  },
+  "D00437": {
+   "risk": 0.523,
+   "level": "Medium",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Advised after 2 pm, when billing and pharmacy queues are longer (about 3.0 hours).",
+    "Weekend discharges run slower here (about 3.4 hours).",
+    "Pharmacy has returns to process."
+   ]
+  },
+  "D00438": {
+   "risk": 0.966,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Insurance (TPA) cases need approval first and usually take about 4.1 hours.",
+    "4 other discharges were already in progress on the ward.",
+    "Pharmacy has returns to process."
+   ]
+  },
+  "T001": {
+   "risk": 0.199,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Pharmacy has 10 medicines to issue and returns to process.",
+    "Weekend discharges run slower here (about 3.4 hours)."
+   ]
+  },
+  "T002": {
+   "risk": 0.963,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Cases with Suraksha Health TPA usually take about 5.5 hours in total."
+   ]
+  },
+  "T003": {
+   "risk": 0.078,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Weekend discharges run slower here (about 3.4 hours)."
+   ]
+  },
+  "T004": {
+   "risk": 0.764,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Government-scheme cases need pre-authorisation and usually take about 4.1 hours.",
+    "Weekend discharges run slower here (about 3.4 hours).",
+    "3 other discharges were already in progress on the ward."
+   ]
+  },
+  "T005": {
+   "risk": 0.952,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Insurance (TPA) cases need approval first and usually take about 4.1 hours.",
+    "4 other discharges were already in progress on the ward.",
+    "Pharmacy has 9 medicines to issue and returns to process."
+   ]
+  },
+  "T006": {
+   "risk": 0.094,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "3 other discharges were already in progress on the ward.",
+    "Weekend discharges run slower here (about 3.4 hours)."
+   ]
+  },
+  "T007": {
+   "risk": 0.899,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Insurance (TPA) cases need approval first and usually take about 4.1 hours.",
+    "4 other discharges were already in progress on the ward.",
+    "Weekend discharges run slower here (about 3.4 hours)."
+   ]
+  },
+  "T008": {
+   "risk": 0.15,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Weekend discharges run slower here (about 3.4 hours).",
+    "5 other discharges were already in progress on the ward.",
+    "Pharmacy has returns to process."
+   ]
+  },
+  "T009": {
+   "risk": 0.777,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Government-scheme cases need pre-authorisation and usually take about 4.1 hours.",
+    "Weekend discharges run slower here (about 3.4 hours).",
+    "6 other discharges were already in progress on the ward."
+   ]
+  }
+ },
+ "grid": {
+  "None|8|0": {
+   "risk": 0.07,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Nothing unusual about this discharge at the moment of advice."
+   ]
+  },
+  "None|8|1": {
+   "risk": 0.09,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Weekend discharges run slower here (about 3.4 hours)."
+   ]
+  },
+  "None|9|0": {
+   "risk": 0.07,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Nothing unusual about this discharge at the moment of advice."
+   ]
+  },
+  "None|9|1": {
+   "risk": 0.09,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Weekend discharges run slower here (about 3.4 hours)."
+   ]
+  },
+  "None|10|0": {
+   "risk": 0.064,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Nothing unusual about this discharge at the moment of advice."
+   ]
+  },
+  "None|10|1": {
+   "risk": 0.086,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Weekend discharges run slower here (about 3.4 hours)."
+   ]
+  },
+  "None|11|0": {
+   "risk": 0.059,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Nothing unusual about this discharge at the moment of advice."
+   ]
+  },
+  "None|11|1": {
+   "risk": 0.086,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Weekend discharges run slower here (about 3.4 hours)."
+   ]
+  },
+  "None|12|0": {
+   "risk": 0.059,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Nothing unusual about this discharge at the moment of advice."
+   ]
+  },
+  "None|12|1": {
+   "risk": 0.089,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Weekend discharges run slower here (about 3.4 hours)."
+   ]
+  },
+  "None|13|0": {
+   "risk": 0.059,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Nothing unusual about this discharge at the moment of advice."
+   ]
+  },
+  "None|13|1": {
+   "risk": 0.089,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Weekend discharges run slower here (about 3.4 hours)."
+   ]
+  },
+  "None|14|0": {
+   "risk": 0.12,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Advised after 2 pm, when billing and pharmacy queues are longer (about 3.0 hours)."
+   ]
+  },
+  "None|14|1": {
+   "risk": 0.201,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Advised after 2 pm, when billing and pharmacy queues are longer (about 3.0 hours).",
+    "Weekend discharges run slower here (about 3.4 hours)."
+   ]
+  },
+  "None|15|0": {
+   "risk": 0.125,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Advised after 2 pm, when billing and pharmacy queues are longer (about 3.0 hours)."
+   ]
+  },
+  "None|15|1": {
+   "risk": 0.228,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Advised after 2 pm, when billing and pharmacy queues are longer (about 3.0 hours).",
+    "Weekend discharges run slower here (about 3.4 hours)."
+   ]
+  },
+  "None|16|0": {
+   "risk": 0.1,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Advised after 2 pm, when billing and pharmacy queues are longer (about 3.0 hours)."
+   ]
+  },
+  "None|16|1": {
+   "risk": 0.188,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Advised after 2 pm, when billing and pharmacy queues are longer (about 3.0 hours).",
+    "Weekend discharges run slower here (about 3.4 hours)."
+   ]
+  },
+  "None|17|0": {
+   "risk": 0.074,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Nothing unusual about this discharge at the moment of advice."
+   ]
+  },
+  "None|17|1": {
+   "risk": 0.142,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Weekend discharges run slower here (about 3.4 hours).",
+    "Advised after 2 pm, when billing and pharmacy queues are longer (about 3.0 hours)."
+   ]
+  },
+  "None|18|0": {
+   "risk": 0.074,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Nothing unusual about this discharge at the moment of advice."
+   ]
+  },
+  "None|18|1": {
+   "risk": 0.142,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Weekend discharges run slower here (about 3.4 hours).",
+    "Advised after 2 pm, when billing and pharmacy queues are longer (about 3.0 hours)."
+   ]
+  },
+  "Corporate tie-up|8|0": {
+   "risk": 0.081,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Nothing unusual about this discharge at the moment of advice."
+   ]
+  },
+  "Corporate tie-up|8|1": {
+   "risk": 0.121,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Weekend discharges run slower here (about 3.4 hours)."
+   ]
+  },
+  "Corporate tie-up|9|0": {
+   "risk": 0.081,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Nothing unusual about this discharge at the moment of advice."
+   ]
+  },
+  "Corporate tie-up|9|1": {
+   "risk": 0.121,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Weekend discharges run slower here (about 3.4 hours)."
+   ]
+  },
+  "Corporate tie-up|10|0": {
+   "risk": 0.075,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Nothing unusual about this discharge at the moment of advice."
+   ]
+  },
+  "Corporate tie-up|10|1": {
+   "risk": 0.116,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Weekend discharges run slower here (about 3.4 hours)."
+   ]
+  },
+  "Corporate tie-up|11|0": {
+   "risk": 0.069,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Nothing unusual about this discharge at the moment of advice."
+   ]
+  },
+  "Corporate tie-up|11|1": {
+   "risk": 0.116,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Weekend discharges run slower here (about 3.4 hours)."
+   ]
+  },
+  "Corporate tie-up|12|0": {
+   "risk": 0.069,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Nothing unusual about this discharge at the moment of advice."
+   ]
+  },
+  "Corporate tie-up|12|1": {
+   "risk": 0.12,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Weekend discharges run slower here (about 3.4 hours)."
+   ]
+  },
+  "Corporate tie-up|13|0": {
+   "risk": 0.069,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Nothing unusual about this discharge at the moment of advice."
+   ]
+  },
+  "Corporate tie-up|13|1": {
+   "risk": 0.12,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Weekend discharges run slower here (about 3.4 hours)."
+   ]
+  },
+  "Corporate tie-up|14|0": {
+   "risk": 0.169,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Advised after 2 pm, when billing and pharmacy queues are longer (about 3.0 hours)."
+   ]
+  },
+  "Corporate tie-up|14|1": {
+   "risk": 0.307,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Advised after 2 pm, when billing and pharmacy queues are longer (about 3.0 hours).",
+    "Weekend discharges run slower here (about 3.4 hours)."
+   ]
+  },
+  "Corporate tie-up|15|0": {
+   "risk": 0.174,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Advised after 2 pm, when billing and pharmacy queues are longer (about 3.0 hours)."
+   ]
+  },
+  "Corporate tie-up|15|1": {
+   "risk": 0.343,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Advised after 2 pm, when billing and pharmacy queues are longer (about 3.0 hours).",
+    "Weekend discharges run slower here (about 3.4 hours)."
+   ]
+  },
+  "Corporate tie-up|16|0": {
+   "risk": 0.146,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Advised after 2 pm, when billing and pharmacy queues are longer (about 3.0 hours)."
+   ]
+  },
+  "Corporate tie-up|16|1": {
+   "risk": 0.298,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Advised after 2 pm, when billing and pharmacy queues are longer (about 3.0 hours).",
+    "Weekend discharges run slower here (about 3.4 hours)."
+   ]
+  },
+  "Corporate tie-up|17|0": {
+   "risk": 0.11,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Advised after 2 pm, when billing and pharmacy queues are longer (about 3.0 hours)."
+   ]
+  },
+  "Corporate tie-up|17|1": {
+   "risk": 0.233,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Weekend discharges run slower here (about 3.4 hours).",
+    "Advised after 2 pm, when billing and pharmacy queues are longer (about 3.0 hours)."
+   ]
+  },
+  "Corporate tie-up|18|0": {
+   "risk": 0.11,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Advised after 2 pm, when billing and pharmacy queues are longer (about 3.0 hours)."
+   ]
+  },
+  "Corporate tie-up|18|1": {
+   "risk": 0.233,
+   "level": "Low",
+   "likelyBottleneck": "summary",
+   "likelyBottleneckLabel": "Discharge summary",
+   "reasons": [
+    "Weekend discharges run slower here (about 3.4 hours).",
+    "Advised after 2 pm, when billing and pharmacy queues are longer (about 3.0 hours)."
+   ]
+  },
+  "PM-JAY (state)|8|0": {
+   "risk": 0.784,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Government-scheme cases need pre-authorisation and usually take about 4.1 hours."
+   ]
+  },
+  "PM-JAY (state)|8|1": {
+   "risk": 0.815,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Government-scheme cases need pre-authorisation and usually take about 4.1 hours.",
+    "Weekend discharges run slower here (about 3.4 hours)."
+   ]
+  },
+  "PM-JAY (state)|9|0": {
+   "risk": 0.784,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Government-scheme cases need pre-authorisation and usually take about 4.1 hours."
+   ]
+  },
+  "PM-JAY (state)|9|1": {
+   "risk": 0.815,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Government-scheme cases need pre-authorisation and usually take about 4.1 hours.",
+    "Weekend discharges run slower here (about 3.4 hours)."
+   ]
+  },
+  "PM-JAY (state)|10|0": {
+   "risk": 0.769,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Government-scheme cases need pre-authorisation and usually take about 4.1 hours."
+   ]
+  },
+  "PM-JAY (state)|10|1": {
+   "risk": 0.807,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Government-scheme cases need pre-authorisation and usually take about 4.1 hours.",
+    "Weekend discharges run slower here (about 3.4 hours)."
+   ]
+  },
+  "PM-JAY (state)|11|0": {
+   "risk": 0.742,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Government-scheme cases need pre-authorisation and usually take about 4.1 hours."
+   ]
+  },
+  "PM-JAY (state)|11|1": {
+   "risk": 0.797,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Government-scheme cases need pre-authorisation and usually take about 4.1 hours.",
+    "Weekend discharges run slower here (about 3.4 hours)."
+   ]
+  },
+  "PM-JAY (state)|12|0": {
+   "risk": 0.742,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Government-scheme cases need pre-authorisation and usually take about 4.1 hours."
+   ]
+  },
+  "PM-JAY (state)|12|1": {
+   "risk": 0.804,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Government-scheme cases need pre-authorisation and usually take about 4.1 hours.",
+    "Weekend discharges run slower here (about 3.4 hours)."
+   ]
+  },
+  "PM-JAY (state)|13|0": {
+   "risk": 0.742,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Government-scheme cases need pre-authorisation and usually take about 4.1 hours."
+   ]
+  },
+  "PM-JAY (state)|13|1": {
+   "risk": 0.804,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Government-scheme cases need pre-authorisation and usually take about 4.1 hours.",
+    "Weekend discharges run slower here (about 3.4 hours)."
+   ]
+  },
+  "PM-JAY (state)|14|0": {
+   "risk": 0.857,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Government-scheme cases need pre-authorisation and usually take about 4.1 hours.",
+    "Advised after 2 pm, when billing and pharmacy queues are longer (about 3.0 hours)."
+   ]
+  },
+  "PM-JAY (state)|14|1": {
+   "risk": 0.91,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Government-scheme cases need pre-authorisation and usually take about 4.1 hours.",
+    "Advised after 2 pm, when billing and pharmacy queues are longer (about 3.0 hours).",
+    "Weekend discharges run slower here (about 3.4 hours)."
+   ]
+  },
+  "PM-JAY (state)|15|0": {
+   "risk": 0.862,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Government-scheme cases need pre-authorisation and usually take about 4.1 hours.",
+    "Advised after 2 pm, when billing and pharmacy queues are longer (about 3.0 hours)."
+   ]
+  },
+  "PM-JAY (state)|15|1": {
+   "risk": 0.922,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Government-scheme cases need pre-authorisation and usually take about 4.1 hours.",
+    "Advised after 2 pm, when billing and pharmacy queues are longer (about 3.0 hours).",
+    "Weekend discharges run slower here (about 3.4 hours)."
+   ]
+  },
+  "PM-JAY (state)|16|0": {
+   "risk": 0.83,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Government-scheme cases need pre-authorisation and usually take about 4.1 hours.",
+    "Advised after 2 pm, when billing and pharmacy queues are longer (about 3.0 hours)."
+   ]
+  },
+  "PM-JAY (state)|16|1": {
+   "risk": 0.903,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Government-scheme cases need pre-authorisation and usually take about 4.1 hours.",
+    "Advised after 2 pm, when billing and pharmacy queues are longer (about 3.0 hours).",
+    "Weekend discharges run slower here (about 3.4 hours)."
+   ]
+  },
+  "PM-JAY (state)|17|0": {
+   "risk": 0.777,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Government-scheme cases need pre-authorisation and usually take about 4.1 hours."
+   ]
+  },
+  "PM-JAY (state)|17|1": {
+   "risk": 0.869,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Government-scheme cases need pre-authorisation and usually take about 4.1 hours.",
+    "Weekend discharges run slower here (about 3.4 hours).",
+    "Advised after 2 pm, when billing and pharmacy queues are longer (about 3.0 hours)."
+   ]
+  },
+  "PM-JAY (state)|18|0": {
+   "risk": 0.777,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Government-scheme cases need pre-authorisation and usually take about 4.1 hours."
+   ]
+  },
+  "PM-JAY (state)|18|1": {
+   "risk": 0.869,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Government-scheme cases need pre-authorisation and usually take about 4.1 hours.",
+    "Weekend discharges run slower here (about 3.4 hours).",
+    "Advised after 2 pm, when billing and pharmacy queues are longer (about 3.0 hours)."
+   ]
+  },
+  "Suraksha Health TPA|8|0": {
+   "risk": 0.961,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Cases with Suraksha Health TPA usually take about 5.5 hours in total."
+   ]
+  },
+  "Suraksha Health TPA|8|1": {
+   "risk": 0.969,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Cases with Suraksha Health TPA usually take about 5.5 hours in total."
+   ]
+  },
+  "Suraksha Health TPA|9|0": {
+   "risk": 0.961,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Cases with Suraksha Health TPA usually take about 5.5 hours in total."
+   ]
+  },
+  "Suraksha Health TPA|9|1": {
+   "risk": 0.969,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Cases with Suraksha Health TPA usually take about 5.5 hours in total."
+   ]
+  },
+  "Suraksha Health TPA|10|0": {
+   "risk": 0.956,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Cases with Suraksha Health TPA usually take about 5.5 hours in total."
+   ]
+  },
+  "Suraksha Health TPA|10|1": {
+   "risk": 0.967,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Cases with Suraksha Health TPA usually take about 5.5 hours in total."
+   ]
+  },
+  "Suraksha Health TPA|11|0": {
+   "risk": 0.953,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Cases with Suraksha Health TPA usually take about 5.5 hours in total."
+   ]
+  },
+  "Suraksha Health TPA|11|1": {
+   "risk": 0.966,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Cases with Suraksha Health TPA usually take about 5.5 hours in total."
+   ]
+  },
+  "Suraksha Health TPA|12|0": {
+   "risk": 0.953,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Cases with Suraksha Health TPA usually take about 5.5 hours in total."
+   ]
+  },
+  "Suraksha Health TPA|12|1": {
+   "risk": 0.968,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Cases with Suraksha Health TPA usually take about 5.5 hours in total."
+   ]
+  },
+  "Suraksha Health TPA|13|0": {
+   "risk": 0.953,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Cases with Suraksha Health TPA usually take about 5.5 hours in total."
+   ]
+  },
+  "Suraksha Health TPA|13|1": {
+   "risk": 0.968,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Cases with Suraksha Health TPA usually take about 5.5 hours in total."
+   ]
+  },
+  "Suraksha Health TPA|14|0": {
+   "risk": 0.967,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Cases with Suraksha Health TPA usually take about 5.5 hours in total."
+   ]
+  },
+  "Suraksha Health TPA|14|1": {
+   "risk": 0.981,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Cases with Suraksha Health TPA usually take about 5.5 hours in total."
+   ]
+  },
+  "Suraksha Health TPA|15|0": {
+   "risk": 0.967,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Cases with Suraksha Health TPA usually take about 5.5 hours in total."
+   ]
+  },
+  "Suraksha Health TPA|15|1": {
+   "risk": 0.983,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Cases with Suraksha Health TPA usually take about 5.5 hours in total."
+   ]
+  },
+  "Suraksha Health TPA|16|0": {
+   "risk": 0.958,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Cases with Suraksha Health TPA usually take about 5.5 hours in total."
+   ]
+  },
+  "Suraksha Health TPA|16|1": {
+   "risk": 0.979,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Cases with Suraksha Health TPA usually take about 5.5 hours in total.",
+    "Weekend discharges run slower here (about 3.4 hours)."
+   ]
+  },
+  "Suraksha Health TPA|17|0": {
+   "risk": 0.943,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Cases with Suraksha Health TPA usually take about 5.5 hours in total."
+   ]
+  },
+  "Suraksha Health TPA|17|1": {
+   "risk": 0.971,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Cases with Suraksha Health TPA usually take about 5.5 hours in total.",
+    "Weekend discharges run slower here (about 3.4 hours)."
+   ]
+  },
+  "Suraksha Health TPA|18|0": {
+   "risk": 0.943,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Cases with Suraksha Health TPA usually take about 5.5 hours in total."
+   ]
+  },
+  "Suraksha Health TPA|18|1": {
+   "risk": 0.971,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Cases with Suraksha Health TPA usually take about 5.5 hours in total.",
+    "Weekend discharges run slower here (about 3.4 hours)."
+   ]
+  },
+  "Navjeevan Insurance|8|0": {
+   "risk": 0.871,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Insurance (TPA) cases need approval first and usually take about 4.1 hours."
+   ]
+  },
+  "Navjeevan Insurance|8|1": {
+   "risk": 0.893,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Insurance (TPA) cases need approval first and usually take about 4.1 hours.",
+    "Weekend discharges run slower here (about 3.4 hours)."
+   ]
+  },
+  "Navjeevan Insurance|9|0": {
+   "risk": 0.871,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Insurance (TPA) cases need approval first and usually take about 4.1 hours."
+   ]
+  },
+  "Navjeevan Insurance|9|1": {
+   "risk": 0.893,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Insurance (TPA) cases need approval first and usually take about 4.1 hours.",
+    "Weekend discharges run slower here (about 3.4 hours)."
+   ]
+  },
+  "Navjeevan Insurance|10|0": {
+   "risk": 0.856,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Insurance (TPA) cases need approval first and usually take about 4.1 hours."
+   ]
+  },
+  "Navjeevan Insurance|10|1": {
+   "risk": 0.885,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Insurance (TPA) cases need approval first and usually take about 4.1 hours.",
+    "Weekend discharges run slower here (about 3.4 hours)."
+   ]
+  },
+  "Navjeevan Insurance|11|0": {
+   "risk": 0.845,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Insurance (TPA) cases need approval first and usually take about 4.1 hours."
+   ]
+  },
+  "Navjeevan Insurance|11|1": {
+   "risk": 0.884,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Insurance (TPA) cases need approval first and usually take about 4.1 hours.",
+    "Weekend discharges run slower here (about 3.4 hours)."
+   ]
+  },
+  "Navjeevan Insurance|12|0": {
+   "risk": 0.845,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Insurance (TPA) cases need approval first and usually take about 4.1 hours."
+   ]
+  },
+  "Navjeevan Insurance|12|1": {
+   "risk": 0.888,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Insurance (TPA) cases need approval first and usually take about 4.1 hours.",
+    "Weekend discharges run slower here (about 3.4 hours)."
+   ]
+  },
+  "Navjeevan Insurance|13|0": {
+   "risk": 0.845,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Insurance (TPA) cases need approval first and usually take about 4.1 hours."
+   ]
+  },
+  "Navjeevan Insurance|13|1": {
+   "risk": 0.888,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Insurance (TPA) cases need approval first and usually take about 4.1 hours.",
+    "Weekend discharges run slower here (about 3.4 hours)."
+   ]
+  },
+  "Navjeevan Insurance|14|0": {
+   "risk": 0.904,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Insurance (TPA) cases need approval first and usually take about 4.1 hours.",
+    "Advised after 2 pm, when billing and pharmacy queues are longer (about 3.0 hours)."
+   ]
+  },
+  "Navjeevan Insurance|14|1": {
+   "risk": 0.942,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Insurance (TPA) cases need approval first and usually take about 4.1 hours.",
+    "Advised after 2 pm, when billing and pharmacy queues are longer (about 3.0 hours)."
+   ]
+  },
+  "Navjeevan Insurance|15|0": {
+   "risk": 0.904,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Insurance (TPA) cases need approval first and usually take about 4.1 hours.",
+    "Advised after 2 pm, when billing and pharmacy queues are longer (about 3.0 hours)."
+   ]
+  },
+  "Navjeevan Insurance|15|1": {
+   "risk": 0.949,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Insurance (TPA) cases need approval first and usually take about 4.1 hours.",
+    "Advised after 2 pm, when billing and pharmacy queues are longer (about 3.0 hours)."
+   ]
+  },
+  "Navjeevan Insurance|16|0": {
+   "risk": 0.881,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Insurance (TPA) cases need approval first and usually take about 4.1 hours.",
+    "Advised after 2 pm, when billing and pharmacy queues are longer (about 3.0 hours)."
+   ]
+  },
+  "Navjeevan Insurance|16|1": {
+   "risk": 0.935,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Insurance (TPA) cases need approval first and usually take about 4.1 hours.",
+    "Weekend discharges run slower here (about 3.4 hours)."
+   ]
+  },
+  "Navjeevan Insurance|17|0": {
+   "risk": 0.841,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Insurance (TPA) cases need approval first and usually take about 4.1 hours."
+   ]
+  },
+  "Navjeevan Insurance|17|1": {
+   "risk": 0.912,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Insurance (TPA) cases need approval first and usually take about 4.1 hours.",
+    "Weekend discharges run slower here (about 3.4 hours)."
+   ]
+  },
+  "Navjeevan Insurance|18|0": {
+   "risk": 0.841,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Insurance (TPA) cases need approval first and usually take about 4.1 hours."
+   ]
+  },
+  "Navjeevan Insurance|18|1": {
+   "risk": 0.912,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Insurance (TPA) cases need approval first and usually take about 4.1 hours.",
+    "Weekend discharges run slower here (about 3.4 hours)."
+   ]
+  },
+  "Kavach General|8|0": {
+   "risk": 0.817,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Insurance (TPA) cases need approval first and usually take about 4.1 hours."
+   ]
+  },
+  "Kavach General|8|1": {
+   "risk": 0.855,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Insurance (TPA) cases need approval first and usually take about 4.1 hours.",
+    "Weekend discharges run slower here (about 3.4 hours)."
+   ]
+  },
+  "Kavach General|9|0": {
+   "risk": 0.817,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Insurance (TPA) cases need approval first and usually take about 4.1 hours."
+   ]
+  },
+  "Kavach General|9|1": {
+   "risk": 0.855,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Insurance (TPA) cases need approval first and usually take about 4.1 hours.",
+    "Weekend discharges run slower here (about 3.4 hours)."
+   ]
+  },
+  "Kavach General|10|0": {
+   "risk": 0.797,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Insurance (TPA) cases need approval first and usually take about 4.1 hours."
+   ]
+  },
+  "Kavach General|10|1": {
+   "risk": 0.843,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Insurance (TPA) cases need approval first and usually take about 4.1 hours.",
+    "Weekend discharges run slower here (about 3.4 hours)."
+   ]
+  },
+  "Kavach General|11|0": {
+   "risk": 0.774,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Insurance (TPA) cases need approval first and usually take about 4.1 hours."
+   ]
+  },
+  "Kavach General|11|1": {
+   "risk": 0.836,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Insurance (TPA) cases need approval first and usually take about 4.1 hours.",
+    "Weekend discharges run slower here (about 3.4 hours)."
+   ]
+  },
+  "Kavach General|12|0": {
+   "risk": 0.774,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Insurance (TPA) cases need approval first and usually take about 4.1 hours."
+   ]
+  },
+  "Kavach General|12|1": {
+   "risk": 0.842,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Insurance (TPA) cases need approval first and usually take about 4.1 hours.",
+    "Weekend discharges run slower here (about 3.4 hours)."
+   ]
+  },
+  "Kavach General|13|0": {
+   "risk": 0.774,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Insurance (TPA) cases need approval first and usually take about 4.1 hours."
+   ]
+  },
+  "Kavach General|13|1": {
+   "risk": 0.842,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Insurance (TPA) cases need approval first and usually take about 4.1 hours.",
+    "Weekend discharges run slower here (about 3.4 hours)."
+   ]
+  },
+  "Kavach General|14|0": {
+   "risk": 0.856,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Insurance (TPA) cases need approval first and usually take about 4.1 hours.",
+    "Advised after 2 pm, when billing and pharmacy queues are longer (about 3.0 hours)."
+   ]
+  },
+  "Kavach General|14|1": {
+   "risk": 0.916,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Insurance (TPA) cases need approval first and usually take about 4.1 hours.",
+    "Advised after 2 pm, when billing and pharmacy queues are longer (about 3.0 hours)."
+   ]
+  },
+  "Kavach General|15|0": {
+   "risk": 0.856,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Insurance (TPA) cases need approval first and usually take about 4.1 hours.",
+    "Advised after 2 pm, when billing and pharmacy queues are longer (about 3.0 hours)."
+   ]
+  },
+  "Kavach General|15|1": {
+   "risk": 0.925,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Insurance (TPA) cases need approval first and usually take about 4.1 hours.",
+    "Advised after 2 pm, when billing and pharmacy queues are longer (about 3.0 hours)."
+   ]
+  },
+  "Kavach General|16|0": {
+   "risk": 0.823,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Insurance (TPA) cases need approval first and usually take about 4.1 hours.",
+    "Advised after 2 pm, when billing and pharmacy queues are longer (about 3.0 hours)."
+   ]
+  },
+  "Kavach General|16|1": {
+   "risk": 0.906,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Insurance (TPA) cases need approval first and usually take about 4.1 hours.",
+    "Weekend discharges run slower here (about 3.4 hours)."
+   ]
+  },
+  "Kavach General|17|0": {
+   "risk": 0.775,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Insurance (TPA) cases need approval first and usually take about 4.1 hours."
+   ]
+  },
+  "Kavach General|17|1": {
+   "risk": 0.877,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Insurance (TPA) cases need approval first and usually take about 4.1 hours.",
+    "Weekend discharges run slower here (about 3.4 hours)."
+   ]
+  },
+  "Kavach General|18|0": {
+   "risk": 0.775,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Insurance (TPA) cases need approval first and usually take about 4.1 hours."
+   ]
+  },
+  "Kavach General|18|1": {
+   "risk": 0.877,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Insurance (TPA) cases need approval first and usually take about 4.1 hours.",
+    "Weekend discharges run slower here (about 3.4 hours)."
+   ]
+  },
+  "Arogya Plus|8|0": {
+   "risk": 0.871,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Insurance (TPA) cases need approval first and usually take about 4.1 hours."
+   ]
+  },
+  "Arogya Plus|8|1": {
+   "risk": 0.9,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Insurance (TPA) cases need approval first and usually take about 4.1 hours.",
+    "Weekend discharges run slower here (about 3.4 hours)."
+   ]
+  },
+  "Arogya Plus|9|0": {
+   "risk": 0.871,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Insurance (TPA) cases need approval first and usually take about 4.1 hours."
+   ]
+  },
+  "Arogya Plus|9|1": {
+   "risk": 0.9,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Insurance (TPA) cases need approval first and usually take about 4.1 hours.",
+    "Weekend discharges run slower here (about 3.4 hours)."
+   ]
+  },
+  "Arogya Plus|10|0": {
+   "risk": 0.856,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Insurance (TPA) cases need approval first and usually take about 4.1 hours."
+   ]
+  },
+  "Arogya Plus|10|1": {
+   "risk": 0.891,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Insurance (TPA) cases need approval first and usually take about 4.1 hours.",
+    "Weekend discharges run slower here (about 3.4 hours)."
+   ]
+  },
+  "Arogya Plus|11|0": {
+   "risk": 0.845,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Insurance (TPA) cases need approval first and usually take about 4.1 hours."
+   ]
+  },
+  "Arogya Plus|11|1": {
+   "risk": 0.891,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Insurance (TPA) cases need approval first and usually take about 4.1 hours.",
+    "Weekend discharges run slower here (about 3.4 hours)."
+   ]
+  },
+  "Arogya Plus|12|0": {
+   "risk": 0.845,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Insurance (TPA) cases need approval first and usually take about 4.1 hours."
+   ]
+  },
+  "Arogya Plus|12|1": {
+   "risk": 0.895,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Insurance (TPA) cases need approval first and usually take about 4.1 hours.",
+    "Weekend discharges run slower here (about 3.4 hours)."
+   ]
+  },
+  "Arogya Plus|13|0": {
+   "risk": 0.845,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Insurance (TPA) cases need approval first and usually take about 4.1 hours."
+   ]
+  },
+  "Arogya Plus|13|1": {
+   "risk": 0.895,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Insurance (TPA) cases need approval first and usually take about 4.1 hours.",
+    "Weekend discharges run slower here (about 3.4 hours)."
+   ]
+  },
+  "Arogya Plus|14|0": {
+   "risk": 0.905,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Insurance (TPA) cases need approval first and usually take about 4.1 hours.",
+    "Advised after 2 pm, when billing and pharmacy queues are longer (about 3.0 hours)."
+   ]
+  },
+  "Arogya Plus|14|1": {
+   "risk": 0.946,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Insurance (TPA) cases need approval first and usually take about 4.1 hours.",
+    "Advised after 2 pm, when billing and pharmacy queues are longer (about 3.0 hours)."
+   ]
+  },
+  "Arogya Plus|15|0": {
+   "risk": 0.905,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Insurance (TPA) cases need approval first and usually take about 4.1 hours.",
+    "Advised after 2 pm, when billing and pharmacy queues are longer (about 3.0 hours)."
+   ]
+  },
+  "Arogya Plus|15|1": {
+   "risk": 0.952,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Insurance (TPA) cases need approval first and usually take about 4.1 hours.",
+    "Advised after 2 pm, when billing and pharmacy queues are longer (about 3.0 hours)."
+   ]
+  },
+  "Arogya Plus|16|0": {
+   "risk": 0.881,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Insurance (TPA) cases need approval first and usually take about 4.1 hours.",
+    "Advised after 2 pm, when billing and pharmacy queues are longer (about 3.0 hours)."
+   ]
+  },
+  "Arogya Plus|16|1": {
+   "risk": 0.939,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Insurance (TPA) cases need approval first and usually take about 4.1 hours.",
+    "Weekend discharges run slower here (about 3.4 hours)."
+   ]
+  },
+  "Arogya Plus|17|0": {
+   "risk": 0.836,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Insurance (TPA) cases need approval first and usually take about 4.1 hours."
+   ]
+  },
+  "Arogya Plus|17|1": {
+   "risk": 0.914,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Insurance (TPA) cases need approval first and usually take about 4.1 hours.",
+    "Weekend discharges run slower here (about 3.4 hours)."
+   ]
+  },
+  "Arogya Plus|18|0": {
+   "risk": 0.836,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Insurance (TPA) cases need approval first and usually take about 4.1 hours."
+   ]
+  },
+  "Arogya Plus|18|1": {
+   "risk": 0.914,
+   "level": "High",
+   "likelyBottleneck": "tpa",
+   "likelyBottleneckLabel": "TPA approval",
+   "reasons": [
+    "Insurance (TPA) cases need approval first and usually take about 4.1 hours.",
+    "Weekend discharges run slower here (about 3.4 hours)."
+   ]
+  }
+ }
+}

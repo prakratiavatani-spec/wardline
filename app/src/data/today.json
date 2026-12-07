@@ -1,0 +1,852 @@
+{
+ "note": "Synthetic data, for demonstration only. Times are minutes relative to when the demo opens.",
+ "ward": "Ward 4B",
+ "discharges": [
+  {
+   "id": "T001",
+   "bed": 12,
+   "patientId": "P-396749",
+   "age": 86,
+   "payerType": "Cash",
+   "insurer": "None",
+   "numMedicines": 10,
+   "hasReturns": true,
+   "advisedMin": -280.0,
+   "inProgressAtAdvice": 0,
+   "steps": [
+    {
+     "id": "advised",
+     "name": "Discharge advised",
+     "ownerRole": "Doctor",
+     "owner": "Dr. Meera Rao",
+     "status": "done",
+     "startedMin": -280.0,
+     "completedMin": -280.0,
+     "note": ""
+    },
+    {
+     "id": "orders",
+     "name": "Discharge orders executed",
+     "ownerRole": "Staff nurse",
+     "owner": "Nurse Joseph",
+     "status": "done",
+     "startedMin": -280.0,
+     "completedMin": -254.8,
+     "note": ""
+    },
+    {
+     "id": "summary",
+     "name": "Discharge summary prepared",
+     "ownerRole": "Summary executive",
+     "owner": "Pooja (Summary)",
+     "status": "done",
+     "startedMin": -280.0,
+     "completedMin": -227.2,
+     "note": ""
+    },
+    {
+     "id": "bill",
+     "name": "Final bill prepared",
+     "ownerRole": "Billing desk",
+     "owner": "Sneha (Billing)",
+     "status": "done",
+     "startedMin": -254.8,
+     "completedMin": -206.7,
+     "note": ""
+    },
+    {
+     "id": "tpa",
+     "name": "Insurance / TPA approval",
+     "ownerRole": "TPA desk",
+     "owner": null,
+     "status": "not_needed",
+     "startedMin": null,
+     "completedMin": null,
+     "note": ""
+    },
+    {
+     "id": "pharmacy",
+     "name": "Medicines issued and returns processed",
+     "ownerRole": "Pharmacy",
+     "owner": "Manoj (Pharmacy)",
+     "status": "done",
+     "startedMin": -254.8,
+     "completedMin": -212.1,
+     "note": ""
+    },
+    {
+     "id": "settle",
+     "name": "Bill settled and handed over",
+     "ownerRole": "Billing desk",
+     "owner": "Rahul (Billing)",
+     "status": "done",
+     "startedMin": -206.7,
+     "completedMin": -179.1,
+     "note": ""
+    },
+    {
+     "id": "gatepass",
+     "name": "Gate pass issued, patient leaves",
+     "ownerRole": "Security",
+     "owner": "Gate desk A",
+     "status": "done",
+     "startedMin": -179.1,
+     "completedMin": -172.8,
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "T002",
+   "bed": 7,
+   "patientId": "P-702345",
+   "age": 59,
+   "payerType": "TPA",
+   "insurer": "Suraksha Health TPA",
+   "numMedicines": 8,
+   "hasReturns": false,
+   "advisedMin": -245.0,
+   "inProgressAtAdvice": 1,
+   "steps": [
+    {
+     "id": "advised",
+     "name": "Discharge advised",
+     "ownerRole": "Doctor",
+     "owner": "Dr. Sana Qureshi",
+     "status": "done",
+     "startedMin": -245.0,
+     "completedMin": -245.0,
+     "note": ""
+    },
+    {
+     "id": "orders",
+     "name": "Discharge orders executed",
+     "ownerRole": "Staff nurse",
+     "owner": "Nurse Kavya",
+     "status": "done",
+     "startedMin": -245.0,
+     "completedMin": -194.7,
+     "note": ""
+    },
+    {
+     "id": "summary",
+     "name": "Discharge summary prepared",
+     "ownerRole": "Summary executive",
+     "owner": "Imran (Summary)",
+     "status": "done",
+     "startedMin": -245.0,
+     "completedMin": -179.3,
+     "note": ""
+    },
+    {
+     "id": "bill",
+     "name": "Final bill prepared",
+     "ownerRole": "Billing desk",
+     "owner": "Rahul (Billing)",
+     "status": "done",
+     "startedMin": -194.7,
+     "completedMin": -111.5,
+     "note": ""
+    },
+    {
+     "id": "tpa",
+     "name": "Insurance / TPA approval",
+     "ownerRole": "TPA desk",
+     "owner": "Deepak (TPA)",
+     "status": "waiting",
+     "startedMin": -111.5,
+     "completedMin": null,
+     "note": ""
+    },
+    {
+     "id": "pharmacy",
+     "name": "Medicines issued and returns processed",
+     "ownerRole": "Pharmacy",
+     "owner": "Lata (Pharmacy)",
+     "status": "done",
+     "startedMin": -194.7,
+     "completedMin": -169.2,
+     "note": ""
+    },
+    {
+     "id": "settle",
+     "name": "Bill settled and handed over",
+     "ownerRole": "Billing desk",
+     "owner": null,
+     "status": "not_started",
+     "startedMin": null,
+     "completedMin": null,
+     "note": ""
+    },
+    {
+     "id": "gatepass",
+     "name": "Gate pass issued, patient leaves",
+     "ownerRole": "Security",
+     "owner": "Gate desk B",
+     "status": "not_started",
+     "startedMin": null,
+     "completedMin": null,
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "T003",
+   "bed": 3,
+   "patientId": "P-294071",
+   "age": 18,
+   "payerType": "Corporate",
+   "insurer": "Corporate tie-up",
+   "numMedicines": 2,
+   "hasReturns": false,
+   "advisedMin": -295.0,
+   "inProgressAtAdvice": 2,
+   "steps": [
+    {
+     "id": "advised",
+     "name": "Discharge advised",
+     "ownerRole": "Doctor",
+     "owner": "Dr. Arjun Pillai",
+     "status": "done",
+     "startedMin": -295.0,
+     "completedMin": -295.0,
+     "note": ""
+    },
+    {
+     "id": "orders",
+     "name": "Discharge orders executed",
+     "ownerRole": "Staff nurse",
+     "owner": "Nurse Kavya",
+     "status": "done",
+     "startedMin": -295.0,
+     "completedMin": -266.0,
+     "note": ""
+    },
+    {
+     "id": "summary",
+     "name": "Discharge summary prepared",
+     "ownerRole": "Summary executive",
+     "owner": "Imran (Summary)",
+     "status": "done",
+     "startedMin": -295.0,
+     "completedMin": -245.3,
+     "note": ""
+    },
+    {
+     "id": "bill",
+     "name": "Final bill prepared",
+     "ownerRole": "Billing desk",
+     "owner": "Vikram (Billing)",
+     "status": "done",
+     "startedMin": -266.0,
+     "completedMin": -210.9,
+     "note": ""
+    },
+    {
+     "id": "tpa",
+     "name": "Insurance / TPA approval",
+     "ownerRole": "TPA desk",
+     "owner": null,
+     "status": "not_needed",
+     "startedMin": null,
+     "completedMin": null,
+     "note": ""
+    },
+    {
+     "id": "pharmacy",
+     "name": "Medicines issued and returns processed",
+     "ownerRole": "Pharmacy",
+     "owner": "Lata (Pharmacy)",
+     "status": "done",
+     "startedMin": -266.0,
+     "completedMin": -249.1,
+     "note": ""
+    },
+    {
+     "id": "settle",
+     "name": "Bill settled and handed over",
+     "ownerRole": "Billing desk",
+     "owner": "Vikram (Billing)",
+     "status": "done",
+     "startedMin": -210.9,
+     "completedMin": -178.1,
+     "note": ""
+    },
+    {
+     "id": "gatepass",
+     "name": "Gate pass issued, patient leaves",
+     "ownerRole": "Security",
+     "owner": "Gate desk B",
+     "status": "done",
+     "startedMin": -178.1,
+     "completedMin": -170.1,
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "T004",
+   "bed": 21,
+   "patientId": "P-176202",
+   "age": 58,
+   "payerType": "Govt scheme",
+   "insurer": "PM-JAY (state)",
+   "numMedicines": 6,
+   "hasReturns": false,
+   "advisedMin": -210.0,
+   "inProgressAtAdvice": 3,
+   "steps": [
+    {
+     "id": "advised",
+     "name": "Discharge advised",
+     "ownerRole": "Doctor",
+     "owner": "Dr. Meera Rao",
+     "status": "done",
+     "startedMin": -210.0,
+     "completedMin": -210.0,
+     "note": ""
+    },
+    {
+     "id": "orders",
+     "name": "Discharge orders executed",
+     "ownerRole": "Staff nurse",
+     "owner": "Nurse Kavya",
+     "status": "done",
+     "startedMin": -210.0,
+     "completedMin": -178.6,
+     "note": ""
+    },
+    {
+     "id": "summary",
+     "name": "Discharge summary prepared",
+     "ownerRole": "Summary executive",
+     "owner": "Pooja (Summary)",
+     "status": "done",
+     "startedMin": -210.0,
+     "completedMin": -168.2,
+     "note": ""
+    },
+    {
+     "id": "bill",
+     "name": "Final bill prepared",
+     "ownerRole": "Billing desk",
+     "owner": "Rahul (Billing)",
+     "status": "done",
+     "startedMin": -178.6,
+     "completedMin": -98.3,
+     "note": ""
+    },
+    {
+     "id": "tpa",
+     "name": "Insurance / TPA approval",
+     "ownerRole": "TPA desk",
+     "owner": "Deepak (TPA)",
+     "status": "waiting",
+     "startedMin": -98.3,
+     "completedMin": null,
+     "note": ""
+    },
+    {
+     "id": "pharmacy",
+     "name": "Medicines issued and returns processed",
+     "ownerRole": "Pharmacy",
+     "owner": "Manoj (Pharmacy)",
+     "status": "done",
+     "startedMin": -178.6,
+     "completedMin": -147.4,
+     "note": ""
+    },
+    {
+     "id": "settle",
+     "name": "Bill settled and handed over",
+     "ownerRole": "Billing desk",
+     "owner": "Rahul (Billing)",
+     "status": "not_started",
+     "startedMin": null,
+     "completedMin": null,
+     "note": ""
+    },
+    {
+     "id": "gatepass",
+     "name": "Gate pass issued, patient leaves",
+     "ownerRole": "Security",
+     "owner": "Gate desk A",
+     "status": "not_started",
+     "startedMin": null,
+     "completedMin": null,
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "T005",
+   "bed": 16,
+   "patientId": "P-307269",
+   "age": 46,
+   "payerType": "TPA",
+   "insurer": "Navjeevan Insurance",
+   "numMedicines": 9,
+   "hasReturns": true,
+   "advisedMin": -175.0,
+   "inProgressAtAdvice": 4,
+   "steps": [
+    {
+     "id": "advised",
+     "name": "Discharge advised",
+     "ownerRole": "Doctor",
+     "owner": "Dr. Meera Rao",
+     "status": "done",
+     "startedMin": -175.0,
+     "completedMin": -175.0,
+     "note": ""
+    },
+    {
+     "id": "orders",
+     "name": "Discharge orders executed",
+     "ownerRole": "Staff nurse",
+     "owner": "Nurse Anjali",
+     "status": "done",
+     "startedMin": -175.0,
+     "completedMin": -142.9,
+     "note": ""
+    },
+    {
+     "id": "summary",
+     "name": "Discharge summary prepared",
+     "ownerRole": "Summary executive",
+     "owner": "Imran (Summary)",
+     "status": "done",
+     "startedMin": -175.0,
+     "completedMin": -129.3,
+     "note": ""
+    },
+    {
+     "id": "bill",
+     "name": "Final bill prepared",
+     "ownerRole": "Billing desk",
+     "owner": "Vikram (Billing)",
+     "status": "done",
+     "startedMin": -142.9,
+     "completedMin": -77.0,
+     "note": ""
+    },
+    {
+     "id": "tpa",
+     "name": "Insurance / TPA approval",
+     "ownerRole": "TPA desk",
+     "owner": "Deepak (TPA)",
+     "status": "waiting",
+     "startedMin": -77.0,
+     "completedMin": null,
+     "note": ""
+    },
+    {
+     "id": "pharmacy",
+     "name": "Medicines issued and returns processed",
+     "ownerRole": "Pharmacy",
+     "owner": "Manoj (Pharmacy)",
+     "status": "done",
+     "startedMin": -142.9,
+     "completedMin": -91.7,
+     "note": ""
+    },
+    {
+     "id": "settle",
+     "name": "Bill settled and handed over",
+     "ownerRole": "Billing desk",
+     "owner": "Sneha (Billing)",
+     "status": "not_started",
+     "startedMin": null,
+     "completedMin": null,
+     "note": ""
+    },
+    {
+     "id": "gatepass",
+     "name": "Gate pass issued, patient leaves",
+     "ownerRole": "Security",
+     "owner": null,
+     "status": "not_started",
+     "startedMin": null,
+     "completedMin": null,
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "T006",
+   "bed": 9,
+   "patientId": "P-737703",
+   "age": 73,
+   "payerType": "Cash",
+   "insurer": "None",
+   "numMedicines": 5,
+   "hasReturns": false,
+   "advisedMin": -145.0,
+   "inProgressAtAdvice": 3,
+   "steps": [
+    {
+     "id": "advised",
+     "name": "Discharge advised",
+     "ownerRole": "Doctor",
+     "owner": "Dr. Meera Rao",
+     "status": "done",
+     "startedMin": -145.0,
+     "completedMin": -145.0,
+     "note": ""
+    },
+    {
+     "id": "orders",
+     "name": "Discharge orders executed",
+     "ownerRole": "Staff nurse",
+     "owner": "Nurse Joseph",
+     "status": "done",
+     "startedMin": -145.0,
+     "completedMin": -120.0,
+     "note": ""
+    },
+    {
+     "id": "summary",
+     "name": "Discharge summary prepared",
+     "ownerRole": "Summary executive",
+     "owner": "Pooja (Summary)",
+     "status": "done",
+     "startedMin": -145.0,
+     "completedMin": -57.4,
+     "note": ""
+    },
+    {
+     "id": "bill",
+     "name": "Final bill prepared",
+     "ownerRole": "Billing desk",
+     "owner": "Vikram (Billing)",
+     "status": "done",
+     "startedMin": -120.0,
+     "completedMin": -69.8,
+     "note": ""
+    },
+    {
+     "id": "tpa",
+     "name": "Insurance / TPA approval",
+     "ownerRole": "TPA desk",
+     "owner": null,
+     "status": "not_needed",
+     "startedMin": null,
+     "completedMin": null,
+     "note": ""
+    },
+    {
+     "id": "pharmacy",
+     "name": "Medicines issued and returns processed",
+     "ownerRole": "Pharmacy",
+     "owner": "Lata (Pharmacy)",
+     "status": "done",
+     "startedMin": -120.0,
+     "completedMin": -80.2,
+     "note": ""
+    },
+    {
+     "id": "settle",
+     "name": "Bill settled and handed over",
+     "ownerRole": "Billing desk",
+     "owner": "Rahul (Billing)",
+     "status": "done",
+     "startedMin": -57.4,
+     "completedMin": -24.0,
+     "note": ""
+    },
+    {
+     "id": "gatepass",
+     "name": "Gate pass issued, patient leaves",
+     "ownerRole": "Security",
+     "owner": "Gate desk A",
+     "status": "done",
+     "startedMin": -24.0,
+     "completedMin": -13.0,
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "T007",
+   "bed": 27,
+   "patientId": "P-257016",
+   "age": 64,
+   "payerType": "TPA",
+   "insurer": "Kavach General",
+   "numMedicines": 8,
+   "hasReturns": false,
+   "advisedMin": -95.0,
+   "inProgressAtAdvice": 4,
+   "steps": [
+    {
+     "id": "advised",
+     "name": "Discharge advised",
+     "ownerRole": "Doctor",
+     "owner": "Dr. Arjun Pillai",
+     "status": "done",
+     "startedMin": -95.0,
+     "completedMin": -95.0,
+     "note": ""
+    },
+    {
+     "id": "orders",
+     "name": "Discharge orders executed",
+     "ownerRole": "Staff nurse",
+     "owner": "Nurse Anjali",
+     "status": "done",
+     "startedMin": -95.0,
+     "completedMin": -48.5,
+     "note": ""
+    },
+    {
+     "id": "summary",
+     "name": "Discharge summary prepared",
+     "ownerRole": "Summary executive",
+     "owner": "Imran (Summary)",
+     "status": "done",
+     "startedMin": -95.0,
+     "completedMin": -10.0,
+     "note": ""
+    },
+    {
+     "id": "bill",
+     "name": "Final bill prepared",
+     "ownerRole": "Billing desk",
+     "owner": "Sneha (Billing)",
+     "status": "in_progress",
+     "startedMin": -48.5,
+     "completedMin": null,
+     "note": ""
+    },
+    {
+     "id": "tpa",
+     "name": "Insurance / TPA approval",
+     "ownerRole": "TPA desk",
+     "owner": "Farah (TPA)",
+     "status": "not_started",
+     "startedMin": null,
+     "completedMin": null,
+     "note": ""
+    },
+    {
+     "id": "pharmacy",
+     "name": "Medicines issued and returns processed",
+     "ownerRole": "Pharmacy",
+     "owner": "Lata (Pharmacy)",
+     "status": "done",
+     "startedMin": -48.5,
+     "completedMin": -11.3,
+     "note": ""
+    },
+    {
+     "id": "settle",
+     "name": "Bill settled and handed over",
+     "ownerRole": "Billing desk",
+     "owner": null,
+     "status": "not_started",
+     "startedMin": null,
+     "completedMin": null,
+     "note": ""
+    },
+    {
+     "id": "gatepass",
+     "name": "Gate pass issued, patient leaves",
+     "ownerRole": "Security",
+     "owner": "Gate desk A",
+     "status": "not_started",
+     "startedMin": null,
+     "completedMin": null,
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "T008",
+   "bed": 5,
+   "patientId": "P-960260",
+   "age": 63,
+   "payerType": "Cash",
+   "insurer": "None",
+   "numMedicines": 5,
+   "hasReturns": true,
+   "advisedMin": -50.0,
+   "inProgressAtAdvice": 5,
+   "steps": [
+    {
+     "id": "advised",
+     "name": "Discharge advised",
+     "ownerRole": "Doctor",
+     "owner": "Dr. Sana Qureshi",
+     "status": "done",
+     "startedMin": -50.0,
+     "completedMin": -50.0,
+     "note": ""
+    },
+    {
+     "id": "orders",
+     "name": "Discharge orders executed",
+     "ownerRole": "Staff nurse",
+     "owner": "Nurse Ritu",
+     "status": "done",
+     "startedMin": -50.0,
+     "completedMin": -24.6,
+     "note": ""
+    },
+    {
+     "id": "summary",
+     "name": "Discharge summary prepared",
+     "ownerRole": "Summary executive",
+     "owner": "Pooja (Summary)",
+     "status": "in_progress",
+     "startedMin": -50.0,
+     "completedMin": null,
+     "note": ""
+    },
+    {
+     "id": "bill",
+     "name": "Final bill prepared",
+     "ownerRole": "Billing desk",
+     "owner": "Rahul (Billing)",
+     "status": "in_progress",
+     "startedMin": -24.6,
+     "completedMin": null,
+     "note": ""
+    },
+    {
+     "id": "tpa",
+     "name": "Insurance / TPA approval",
+     "ownerRole": "TPA desk",
+     "owner": null,
+     "status": "not_needed",
+     "startedMin": null,
+     "completedMin": null,
+     "note": ""
+    },
+    {
+     "id": "pharmacy",
+     "name": "Medicines issued and returns processed",
+     "ownerRole": "Pharmacy",
+     "owner": "Manoj (Pharmacy)",
+     "status": "in_progress",
+     "startedMin": -24.6,
+     "completedMin": null,
+     "note": ""
+    },
+    {
+     "id": "settle",
+     "name": "Bill settled and handed over",
+     "ownerRole": "Billing desk",
+     "owner": "Rahul (Billing)",
+     "status": "not_started",
+     "startedMin": null,
+     "completedMin": null,
+     "note": ""
+    },
+    {
+     "id": "gatepass",
+     "name": "Gate pass issued, patient leaves",
+     "ownerRole": "Security",
+     "owner": null,
+     "status": "not_started",
+     "startedMin": null,
+     "completedMin": null,
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "T009",
+   "bed": 18,
+   "patientId": "P-494971",
+   "age": 56,
+   "payerType": "Govt scheme",
+   "insurer": "PM-JAY (state)",
+   "numMedicines": 5,
+   "hasReturns": true,
+   "advisedMin": -25.0,
+   "inProgressAtAdvice": 6,
+   "steps": [
+    {
+     "id": "advised",
+     "name": "Discharge advised",
+     "ownerRole": "Doctor",
+     "owner": "Dr. Arjun Pillai",
+     "status": "done",
+     "startedMin": -25.0,
+     "completedMin": -25.0,
+     "note": ""
+    },
+    {
+     "id": "orders",
+     "name": "Discharge orders executed",
+     "ownerRole": "Staff nurse",
+     "owner": "Nurse Kavya",
+     "status": "done",
+     "startedMin": -25.0,
+     "completedMin": -2.0,
+     "note": ""
+    },
+    {
+     "id": "summary",
+     "name": "Discharge summary prepared",
+     "ownerRole": "Summary executive",
+     "owner": "Imran (Summary)",
+     "status": "in_progress",
+     "startedMin": -25.0,
+     "completedMin": null,
+     "note": ""
+    },
+    {
+     "id": "bill",
+     "name": "Final bill prepared",
+     "ownerRole": "Billing desk",
+     "owner": "Sneha (Billing)",
+     "status": "in_progress",
+     "startedMin": -2.0,
+     "completedMin": null,
+     "note": ""
+    },
+    {
+     "id": "tpa",
+     "name": "Insurance / TPA approval",
+     "ownerRole": "TPA desk",
+     "owner": "Deepak (TPA)",
+     "status": "not_started",
+     "startedMin": null,
+     "completedMin": null,
+     "note": ""
+    },
+    {
+     "id": "pharmacy",
+     "name": "Medicines issued and returns processed",
+     "ownerRole": "Pharmacy",
+     "owner": "Lata (Pharmacy)",
+     "status": "in_progress",
+     "startedMin": -2.0,
+     "completedMin": null,
+     "note": ""
+    },
+    {
+     "id": "settle",
+     "name": "Bill settled and handed over",
+     "ownerRole": "Billing desk",
+     "owner": null,
+     "status": "not_started",
+     "startedMin": null,
+     "completedMin": null,
+     "note": ""
+    },
+    {
+     "id": "gatepass",
+     "name": "Gate pass issued, patient leaves",
+     "ownerRole": "Security",
+     "owner": null,
+     "status": "not_started",
+     "startedMin": null,
+     "completedMin": null,
+     "note": ""
+    }
+   ]
+  }
+ ]
+}

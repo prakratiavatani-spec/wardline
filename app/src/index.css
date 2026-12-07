@@ -1,0 +1,127 @@
+@import "tailwindcss";
+
+/*
+  Design tokens. Every colour, radius and shadow in the app comes from here.
+  Look and feel borrowed from the reference recording (see /references/NOTES.md):
+  pale cool canvas, frosted white cards, navy active pill, light numerals.
+  Status colours have fixed meanings (PRD §9) and pass WCAG AA as text on white.
+*/
+@theme {
+  --font-sans: "Helvetica Neue", Helvetica, Arial, sans-serif;
+
+  /* Surfaces */
+  --color-canvas: #e8ecf2;
+  --color-surface: #ffffff;
+  --color-inset: #f4f6f9;         /* card inside a card */
+  --color-line: #dfe4eb;          /* hairline borders */
+
+  /* Text */
+  --color-ink: #18202c;
+  --color-ink-2: #465163;         /* secondary, 8:1 on white */
+  --color-ink-3: #5d6878;         /* labels, 5.6:1 on white */
+
+  /* Brand */
+  --color-navy: #22396a;
+  --color-navy-soft: #e6ebf5;
+
+  /* Status: fill colours (dots, bars) and text colours (words) */
+  --color-st-grey: #868f9d;        /* fills reach 3:1 on cards (WCAG 1.4.11) */
+  --color-st-grey-text: #5d6878;
+  --color-st-blue: #2f6fe4;
+  --color-st-blue-text: #1d56c4;
+  --color-st-blue-soft: #e8f0fd;
+  --color-st-amber: #c47a00;       /* darker than a typical amber so bars reach 3:1 */
+  --color-st-amber-text: #a15c00;
+  --color-st-amber-soft: #fdf3e1;
+  --color-st-red: #e0484d;
+  --color-st-red-text: #b8262b;
+  --color-st-red-soft: #fdeaea;
+  --color-st-green: #1f9d6a;
+  --color-st-green-text: #14774f;
+  --color-st-green-soft: #e3f5ec;
+
+  --radius-card: 20px;
+  --radius-inner: 14px;
+
+  --shadow-card: 0 1px 2px rgb(20 32 56 / 0.04), 0 12px 32px -16px rgb(20 32 56 / 0.14);
+  --shadow-lift: 0 2px 4px rgb(20 32 56 / 0.05), 0 18px 40px -18px rgb(20 32 56 / 0.22);
+}
+
+@layer base {
+  html { font-family: var(--font-sans); color: var(--color-ink); -webkit-font-smoothing: antialiased; }
+  body {
+    background:
+      radial-gradient(1200px 600px at 15% -10%, #ffffff 0%, transparent 60%),
+      radial-gradient(900px 500px at 100% 0%, #dde5f0 0%, transparent 70%),
+      var(--color-canvas);
+    min-height: 100vh;
+  }
+  /* Visible keyboard focus everywhere (PRD §9 accessibility) */
+  /* The outline follows each element's own corners, so cards keep their shape when focused. */
+  :focus-visible { outline: 2px solid var(--color-st-blue); outline-offset: 2px; }
+  button { cursor: pointer; }
+}
+
+@layer components {
+  /* A frosted white card, like the panels in the reference */
+  .card {
+    background: rgb(255 255 255 / 0.82);
+    backdrop-filter: blur(20px) saturate(160%);
+    border: 1px solid rgb(255 255 255 / 0.9);
+    box-shadow: var(--shadow-card), inset 0 0 0 1px rgb(20 32 56 / 0.03);
+    border-radius: var(--radius-card);
+  }
+  .inset { background: var(--color-inset); border-radius: var(--radius-inner); }
+
+  /* Small grey label with a coloured tick in front: "| Blood pressure" */
+  .tick-label { display: inline-flex; align-items: center; gap: 6px; font-size: 12px; color: var(--color-ink-3); }
+  .tick-label::before { content: ""; width: 3px; height: 10px; border-radius: 2px; background: var(--tick, var(--color-st-blue)); }
+
+  /* Big light numbers with a small unit */
+  .numeral { font-weight: 300; letter-spacing: -0.03em; font-variant-numeric: tabular-nums; line-height: 1; }
+  .tnum { font-variant-numeric: tabular-nums; }
+
+  /* Buttons: feedback on press, not on release */
+  .btn {
+    display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+    min-height: 44px; padding: 0 16px; border-radius: 999px; font-size: 14px; font-weight: 500;
+    transition: transform 100ms ease-out, background-color 150ms ease;
+  }
+  .btn:active { transform: scale(0.97); }
+  .btn-primary { background: var(--color-navy); color: white; }
+  .btn-primary:hover { background: #1b2f59; }
+  .btn-ghost { background: white; color: var(--color-ink); box-shadow: inset 0 0 0 1px var(--color-line); }
+  .btn-ghost:hover { background: var(--color-inset); }
+  .btn:disabled { opacity: 0.45; pointer-events: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition-duration: 1ms !important; animation-duration: 1ms !important; }
+  .btn:active { transform: none; }
+}
+@media (prefers-reduced-transparency: reduce) {
+  .card { background: white; backdrop-filter: none; }
+}
+
+/* Print: only the discharge sheet, no app chrome */
+@media print {
+  @page { size: A4; margin: 14mm; }
+  @page landscape { size: A4 landscape; margin: 10mm; }
+  .print-landscape { page: landscape; }
+  body { background: white; }
+  main { padding: 0 !important; max-width: none !important; }
+  .no-print { display: none !important; }
+  .card { box-shadow: none; border: 1px solid #ccc; backdrop-filter: none; }
+  .print-sheet { padding: 0; }
+  .print-page { break-after: page; }
+  .print-page:last-child { break-after: auto; }
+  .print-sheet tr { break-inside: avoid; }
+}
+
+/* Loading placeholder: a soft grey block with a slow shimmer (none if motion is reduced). */
+.skeleton { border-radius: 8px; background: linear-gradient(90deg, #dce2ea 0%, #eaeef3 50%, #dce2ea 100%); background-size: 200% 100%; animation: shimmer 1.4s ease-in-out infinite; }
+@keyframes shimmer { from { background-position: 100% 0; } to { background-position: -100% 0; } }
+@media (prefers-reduced-motion: reduce) { .skeleton { animation: none !important; } }
+
+/* A field that can't be saved yet gets a red outline, alongside its written message. */
+input[aria-invalid='true'] { box-shadow: inset 0 0 0 1.5px var(--color-st-red-text); }

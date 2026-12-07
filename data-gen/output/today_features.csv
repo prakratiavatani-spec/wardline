@@ -1,0 +1,10 @@
+discharge_id,age,payer_type,insurer,hour_advised,day_of_week,is_weekend,num_medicines,has_returns,in_progress_at_advice
+T001,86,Cash,None,9,Sun,True,10,True,0
+T002,59,TPA,Suraksha Health TPA,9,Sun,True,8,False,1
+T003,18,Corporate,Corporate tie-up,8,Sun,True,2,False,2
+T004,58,Govt scheme,PM-JAY (state),10,Sun,True,6,False,3
+T005,46,TPA,Navjeevan Insurance,10,Sun,True,9,True,4
+T006,73,Cash,None,11,Sun,True,5,False,3
+T007,64,TPA,Kavach General,12,Sun,True,8,False,4
+T008,63,Cash,None,12,Sun,True,5,True,5
+T009,56,Govt scheme,PM-JAY (state),13,Sun,True,5,True,6
