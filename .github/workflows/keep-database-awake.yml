@@ -1,6 +1,8 @@
 # Free Supabase projects fall asleep after about a week with no visits.
 # This visits the database every 3 days so the live demo stays awake.
-# It only reads; it never changes data. The URL and public key are stored as repository secrets.
+# It only reads; it never changes data. A 401 "permission denied" reply is expected and fine:
+# the database itself answered (so it counts as a visit), and it shows signed-out visitors cannot read ward data.
+# The URL and public key are stored as repository secrets.
 name: Keep database awake
 
 on:
