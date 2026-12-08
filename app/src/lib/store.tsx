@@ -13,8 +13,10 @@ import type { Change, Ctx as OpCtx } from './wardOps'
 import { DEMO_STATE, setIntroDone } from './demoState'
 import { applySettings, DEFAULT_SETTINGS, type Settings } from './thresholds'
 import { ROLES } from './meta'
-import { CLOUD } from './supabase'
+import { CLOUD, databaseAwake } from './supabase'
 import { CloudStoreProvider } from './cloudStore'
+import { PageSkeleton } from '../components/States'
+import { Moon } from 'lucide-react'
 import type { Discharge, PayerType, Status, Step, StepId, WardData } from './types'
 
 export const STEP_TEMPLATE: Pick<Step, 'id' | 'name' | 'ownerRole'>[] = [
@@ -77,7 +79,22 @@ function initialState(): SavedState & { settings: Settings; ward: WardData } {
 }
 
 export function StoreProvider({ children }: { children: ReactNode }) {
-  return CLOUD ? <CloudStoreProvider>{children}</CloudStoreProvider> : <LocalStoreProvider>{children}</LocalStoreProvider>
+  // Before using the shared database, check it's awake. If not, fall back to the demo ward in this browser.
+  const [backend, setBackend] = useState<'checking' | 'cloud' | 'asleep' | 'local'>(CLOUD ? 'checking' : 'local')
+  useEffect(() => { if (CLOUD) databaseAwake().then((ok) => setBackend(ok ? 'cloud' : 'asleep')) }, [])
+  if (backend === 'checking') return <main className="mx-auto max-w-[1440px] px-4 pb-16 pt-6 md:px-8"><PageSkeleton /></main>
+  if (backend === 'cloud') return <CloudStoreProvider>{children}</CloudStoreProvider>
+  return <LocalStoreProvider>{backend === 'asleep' && <AsleepNote />}{children}</LocalStoreProvider>
+}
+
+/** Shown when the shared database didn't answer: the visitor still gets the full app, saved in their browser. */
+function AsleepNote() {
+  return (
+    <p role="status" className="flex items-center justify-center gap-2 bg-inset px-4 py-2 text-center text-[13px] text-ink-2">
+      <Moon size={14} aria-hidden className="shrink-0" />
+      Showing the demo ward on this device. Changes stay in this browser, and live sync between devices is paused.
+    </p>
+  )
 }
 
 /** The original browser-only store. */
