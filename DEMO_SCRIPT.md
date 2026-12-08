@@ -7,7 +7,7 @@ the other within a few seconds, and every change says who made it.
 
 - Laptop: Chrome at `localhost:5240`, signed in as **Staff nurse (Sr. Kavya)**, the outgoing nurse.
 - Phone (or a second browser window): signed in as **Staff nurse, next shift (Sr. Meena)**, the incoming nurse.
-  To reach the app from a phone, ask Claude for a temporary share link (it runs the built app through a tunnel).
+  On the phone, open https://wardline-eight.vercel.app and pick the role.
 - Optional third window: **Manager (Dr. Nisha)** on the Overview.
 - Run `npm run seed` in `app/` a few minutes before, so the timers are fresh. (It signs everyone out; sign back in.)
 - Close other tabs, turn on Do Not Disturb, and set the browser zoom to 100%.

@@ -4,6 +4,8 @@ _Formerly DischargeFlow. Renamed on 7 Dec 2026 once it grew from a discharge tra
 
 One live view of the ward: every handover, every discharge, who's doing what, and what's still open.
 
+**Live demo: [wardline-eight.vercel.app](https://wardline-eight.vercel.app)**. Pick a role to sign in. Open it on a second device as another role to watch changes arrive live.
+
 A portfolio prototype for a general medical-surgical ward in a private multi-specialty hospital in India. **Synthetic data only**: every patient, nurse and doctor is fictional, and no real hospital is named or involved.
 This prototype shows live status and timings. It makes no predictions.
 
@@ -100,4 +102,5 @@ Voice notes only rearrange the nurse's own words, and nothing is saved until the
 
 - **If the database is asleep** (free Supabase projects pause after about a week with no visits), the app notices within 6 seconds and opens the built-in demo ward instead, with a small note. Visitors never see an error screen. Try it with `?db=asleep` in the address.
 - **Keep-awake job:** `.github/workflows/keep-database-awake.yml` visits the database every 3 days so it doesn't fall asleep. Run it by hand from the repository's Actions tab. A `401 permission denied` reply is expected: the database answered, and signed-out visitors can't read ward data. GitHub turns scheduled jobs off after 60 days with no activity in the repository (it emails a warning first); press "Enable" in the Actions tab if that happens.
+- **Publishing a new version:** from `app/`, run `npx vercel deploy --prod`. Vercel builds it with the three public `VITE_` settings stored in the project (the demo password is public on purpose: it only opens the fictional demo logins). Every earlier version stays in the Vercel dashboard, so a bad release can be rolled back in one click.
 
