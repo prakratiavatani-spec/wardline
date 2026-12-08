@@ -13,7 +13,9 @@ const EDITABLE: StepId[] = ['orders', 'summary', 'bill', 'tpa', 'pharmacy', 'set
 
 export function SettingsPanel({ onClose }: { onClose: () => void }) {
   const ref = useRef<HTMLDialogElement>(null)
-  const { settings, saveSettings, resetDemo } = useStore()
+  const { settings, saveSettings, resetDemo, ward } = useStore()
+  // The paediatrician setting only matters on a ward with newborns.
+  const hasBabies = ward.patients.some((p) => p.motherId)
   const [draft, setDraft] = useState<Settings>(settings)
   const [confirmReset, setConfirmReset] = useState(false)
   const [resetDone, setResetDone] = useState(false)
@@ -114,13 +116,13 @@ export function SettingsPanel({ onClose }: { onClose: () => void }) {
               </div>
             ))}
             <FieldError id="err-time-order" text={errors['time-order']} />
-            <label className="block text-xs font-medium text-ink-3 sm:w-1/2">
+            {hasBabies && <label className="block text-xs font-medium text-ink-3 sm:w-1/2">
               Flag a baby's paediatrician review after (hours)
               <input className={field} type="number" min={1} max={72} value={sh.paedReviewHours} aria-invalid={!!errors.paed}
                 aria-describedby={errors.paed ? 'err-paed' : undefined}
                 onChange={(e) => setShift({ paedReviewHours: Number(e.target.value) })} />
               <FieldError id="err-paed" text={errors.paed} />
-            </label>
+            </label>}
           </div>
         </fieldset>
 

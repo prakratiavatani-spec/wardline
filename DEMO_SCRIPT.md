@@ -22,7 +22,7 @@ the other within a few seconds, and every change says who made it.
 | 4 | 0:50 | Laptop | Fix the time if needed, press **Save note**, then **Ready to hand over**. | "Nothing is saved until she confirms." |
 | 5 | 1:00 | Phone · same card | Show it already updated. Tick each critical item, then **Acknowledge handover**. | "Sr. Meena is taking over on her phone. She has to tick each critical item, one by one." |
 | 6 | 1:20 | Laptop | Show the card turn to "Acknowledged by Sr. Meena" without touching the laptop. | "Live, on both devices." |
-| 7 | 1:30 | Laptop · Discharges → bed 14 | Show the gate pass waiting for the baby's checklist. | "Mother and baby leave together: the gate pass waits for the baby's vaccines." |
+| 7 | 1:30 | Laptop · Discharges → bed 14 | Show the chain: every step done except the bill being settled, and the gate pass waiting on it. | "Going home is a chain of six teams. Everyone can see whose turn it is." |
 | 8 | 1:42 | Manager · Overview | Show the counts and the activity feed with the actions just made. | "The manager sees the whole ward, and who did what, as it happens." |
 | 9 | 1:55 | End card | "Wardline · synthetic data · no predictions". | |
 

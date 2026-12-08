@@ -1,4 +1,5 @@
-// The demo ward for handover (M9): 22 adults and 5 mother–baby pairs on Ward 4B.
+// The demo ward for handover (M9): 22 adults on Ward 4B, a general medical-surgical ward.
+// The mother-and-baby features still work (give a seed a `baby`), but this ward has none.
 // Synthetic and fictional. Times are pinned to "now" and to the current shift, so the
 // demo always opens mid-shift with a handover being prepared.
 //
@@ -36,17 +37,15 @@ const PATIENTS: Seed[] = [
     ifThen: ['If SpO2 below 88% on 2 L, call Dr. Pillai'], doctor: 'Dr. Arjun Pillai',
     meds: [['Neb. Salbutamol', 'inhaled', ['06:00', '12:00', '18:00', '00:00']], ['Tab. Prednisolone 40 mg', 'oral', ['08:00']]],
     watch: [['SpO2 every 2 hrs', 2, 150]], tasks: [['Repeat ABG', 40, 'Nurse Ritu']] },
-  { bed: '2', ageSex: '28F', dx: 'Post-op, LSCS day 1', story: '28F · C-section day 1 · BP watch · baby with paediatrician', condition: 'watch', concern: 'BP creeping up since afternoon',
-    ifThen: ['If BP above 150/100, call Dr. Iyer'], doctor: 'Dr. Kavita Iyer', family: 'Husband staying. Speaks Hindi and Marathi.',
-    meds: [['Inj. Ceftriaxone 1 g', 'IV', ['08:00', '20:00']], ['Tab. Paracetamol 650 mg', 'oral', ['08:00', '14:00', '20:00', '02:00']]],
-    watch: [['BP every 4 hrs', 4, 200], ['Urine output hourly', 1, 50]],
-    tasks: [['Remove urinary catheter', 90, 'Nurse Kavya'], ['Breastfeeding support visit', null, null]],
-    baby: { story: 'Baby of bed 2 · LSCS · 3.1 kg · feeding well', dx: 'Newborn, LSCS', bornHoursAgo: 26, paedDone: true, feedDone: true, condition: 'stable', concern: 'Mild jaundice, watch colour' } },
-  { bed: '4', ageSex: '31F', dx: 'Normal delivery day 1', story: '31F · normal delivery · stable · going home tomorrow', condition: 'stable', concern: 'Anxious about feeding',
-    doctor: 'Dr. Kavita Iyer', family: 'Mother-in-law staying. Speaks Tamil only.',
-    meds: [['Tab. Iron + folic acid', 'oral', ['14:00']]],
-    tasks: [['Teach cord care before discharge', 120, 'Nurse Kavya']],
-    baby: { story: 'Baby of bed 4 · born 2.8 kg', dx: 'Newborn, normal delivery', bornHoursAgo: 15, paedDone: false, feedDone: true, condition: 'watch', concern: 'Paediatrician review still pending' } },
+  { bed: '2', ageSex: '54F', dx: 'Post-op knee replacement day 1', story: '54F · knee replaced day 1 · pain control', condition: 'watch', concern: 'Pain still 7 out of 10 after the evening dose',
+    ifThen: ['If pain stays above 7 after the rescue dose, call Dr. Iyer'], doctor: 'Dr. Kavita Iyer', family: 'Husband staying. Speaks Hindi and Marathi.',
+    meds: [['Inj. Ceftriaxone 1 g', 'IV', ['08:00', '20:00']], ['Tab. Paracetamol 650 mg', 'oral', ['08:00', '14:00', '20:00', '02:00']], ['Inj. Enoxaparin 40 mg', 'subcut', ['20:00']]],
+    watch: [['Pain score every 4 hrs', 4, 200], ['Drain output every 4 hrs', 4, 50]],
+    tasks: [['Remove urinary catheter', 90, 'Nurse Kavya'], ['Physio: first walk with frame', null, null]] },
+  { bed: '4', ageSex: '41F', dx: 'Acute pancreatitis, settling', story: '41F · pancreatitis · pain settling · starting liquids', condition: 'stable', concern: 'Anxious about starting food again',
+    doctor: 'Dr. Sana Qureshi', family: 'Mother staying. Speaks Tamil only.',
+    meds: [['Inj. Pantoprazole 40 mg', 'IV', ['08:00']]],
+    tasks: [['Start clear liquids, note how she tolerates them', 120, 'Nurse Kavya']] },
   { bed: '5', ageSex: '63M', dx: 'Cellulitis left leg', story: '63M · cellulitis · going home today · bill pending', condition: 'stable', concern: 'Wants to leave before dark',
     doctor: 'Dr. Meera Rao', flags: ['allergy'], allergy: 'Penicillin',
     meds: [['Tab. Linezolid 600 mg', 'oral', ['08:00', '20:00']]], tasks: [['Hand over discharge medicines', 30, 'Nurse Joseph']] },
@@ -65,15 +64,13 @@ const PATIENTS: Seed[] = [
     watch: [['Vitals every 2 hrs', 2, 140], ['Platelet count 6-hourly', 6, 300]], tasks: [['Send platelet count', -35, 'Nurse Joseph'], ['Doctor review: bleeding', 15, 'Dr. Arjun Pillai', 'doctor_review']] },
   { bed: '10', ageSex: '38F', dx: 'Post-op lap chole day 2', story: '38F · gallbladder removed · walking well', condition: 'stable', concern: 'Shoulder tip pain', doctor: 'Dr. Sana Qureshi',
     meds: [['Tab. Paracetamol 650 mg', 'oral', ['08:00', '14:00', '20:00']]], tasks: [] },
-  { bed: '11', ageSex: '26F', dx: 'Post-op, LSCS day 2', story: '26F · C-section day 2 · first baby', condition: 'stable', concern: 'Pain on moving', flags: ['allergy'], allergy: 'Diclofenac',
-    doctor: 'Dr. Kavita Iyer', meds: [['Tab. Paracetamol 650 mg', 'oral', ['08:00', '14:00', '20:00']], ['Inj. Enoxaparin 40 mg', 'subcut', ['20:00']]],
-    baby: { story: 'Baby of bed 11 · 2.6 kg · sleepy feeder', dx: 'Newborn, LSCS', bornHoursAgo: 40, paedDone: true, feedDone: true, condition: 'watch', concern: 'Feeding slowly, weigh tomorrow' } },
+  { bed: '11', ageSex: '36M', dx: 'Post-op hernia repair day 1', story: '36M · hernia repaired day 1 · walking slowly', condition: 'stable', concern: 'Pain on moving', flags: ['allergy'], allergy: 'Diclofenac',
+    doctor: 'Dr. Kavita Iyer', meds: [['Tab. Paracetamol 650 mg', 'oral', ['08:00', '14:00', '20:00']], ['Inj. Enoxaparin 40 mg', 'subcut', ['20:00']]] },
   { bed: '13', ageSex: '81M', dx: 'Fracture neck of femur, post-op day 3', story: '81M · hip fixed day 3 · needs turning', condition: 'watch', concern: 'Red patch on sacrum',
     flags: ['fall_risk'], doctor: 'Dr. Arjun Pillai', meds: [['Inj. Enoxaparin 40 mg', 'subcut', ['20:00']]],
     watch: [['Turn every 2 hrs', 2, 170]], tasks: [['Physio review', 60, null]] },
-  { bed: '14', ageSex: '29F', dx: 'Normal delivery day 2', story: '29F · normal delivery · going home today with baby', condition: 'stable', concern: 'None, keen to go home',
-    doctor: 'Dr. Kavita Iyer', family: 'Husband and sister. Speaks Hindi.', meds: [['Tab. Iron + folic acid', 'oral', ['14:00']]],
-    baby: { story: 'Baby of bed 14 · going home with mother', dx: 'Newborn, normal delivery', bornHoursAgo: 34, paedDone: true, feedDone: true, condition: 'stable', concern: 'Birth vaccines still to give' } },
+  { bed: '14', ageSex: '52M', dx: 'Kidney stone, removed day 1', story: '52M · kidney stone removed · going home today', condition: 'stable', concern: 'None, keen to go home',
+    doctor: 'Dr. Kavita Iyer', family: 'Wife and son. Speaks Hindi.', meds: [['Cap. Tamsulosin 0.4 mg', 'oral', ['20:00']]] },
   { bed: '15', ageSex: '55F', dx: 'Hypertensive urgency', story: '55F · BP 190/110 on admission · settling', condition: 'watch', concern: 'Headache comes back when BP rises',
     doctor: 'Dr. Meera Rao', meds: [['Tab. Amlodipine 5 mg', 'oral', ['08:00']], ['Tab. Labetalol 100 mg', 'oral', ['08:00', '20:00']]],
     watch: [['BP every 2 hrs', 2, 100]], tasks: [['ECG', -60, 'Nurse Ritu']] },
@@ -96,11 +93,10 @@ const PATIENTS: Seed[] = [
     doctor: 'Dr. Meera Rao', flags: ['allergy'], allergy: 'Contrast dye',
     meds: [['Inj. Furosemide 40 mg', 'IV', ['08:00', '16:00']]], watch: [['Urine output hourly', 1, 95], ['Fluid restriction 1 L/day', null, null]],
     tasks: [['Potassium result', -50, null]] },
-  { bed: '24', ageSex: '33F', dx: 'Pre-eclampsia, delivered', story: '33F · pre-eclampsia · delivered this morning · magnesium running', condition: 'critical', concern: 'Reflexes brisk, on magnesium',
-    ifThen: ['If breathing below 12/min or reflexes absent, stop magnesium and call Dr. Iyer'], doctor: 'Dr. Kavita Iyer', family: 'Husband staying. Speaks Bengali.',
-    meds: [['Inj. Magnesium sulphate (as charted)', 'IV', ['10:00', '14:00', '18:00', '22:00']], ['Tab. Labetalol 100 mg', 'oral', ['08:00', '20:00']]],
-    watch: [['Reflexes and breathing hourly', 1, 40], ['Urine output hourly', 1, 40]], tasks: [],
-    baby: { story: 'Baby of bed 24 · preterm 34 weeks · 2.1 kg', dx: 'Newborn, preterm', bornHoursAgo: 9, paedDone: false, feedDone: false, condition: 'watch', concern: 'First feed not yet, sugars to check' } },
+  { bed: '24', ageSex: '47F', dx: 'Diabetic ketoacidosis', story: '47F · DKA · insulin infusion running', condition: 'critical', concern: 'Potassium low on the last check',
+    ifThen: ['If sugar below 100 or potassium below 3.3, pause the insulin infusion and call Dr. Rao'], doctor: 'Dr. Meera Rao', family: 'Husband staying. Speaks Bengali.',
+    meds: [['Insulin infusion (as charted)', 'IV', ['10:00', '14:00', '18:00', '22:00']], ['IV fluids with potassium (as charted)', 'IV', ['08:00', '16:00', '00:00']]],
+    watch: [['Sugar hourly', 1, 40], ['Urine output hourly', 1, 40]], tasks: [] },
   { bed: '25', ageSex: '49M', dx: 'Anaemia, transfusion', story: '49M · Hb 6.8 · second unit of blood running', condition: 'watch', concern: 'Shivered in first unit',
     ifThen: ['If fever or rash during transfusion, stop it and call duty registrar'], doctor: 'Dr. Sana Qureshi', flags: ['allergy'], allergy: 'Sulfa drugs',
     meds: [['Blood, 2nd unit', 'IV', ['16:00']]], watch: [['Vitals every 15 min during transfusion', 0.25, 10]] },
@@ -112,7 +108,7 @@ const ESCALATION: Record<string, string[]> = {
   'Dr. Arjun Pillai': ['Dr. Arjun Pillai (ext 214)', 'Duty registrar (ext 200)'],
   'Dr. Meera Rao': ['Dr. Meera Rao (ext 216)', 'Duty registrar (ext 200)'],
   'Dr. Sana Qureshi': ['Dr. Sana Qureshi (ext 218)', 'Duty registrar (ext 200)'],
-  'Dr. Kavita Iyer': ['Dr. Kavita Iyer (ext 230)', 'Obstetric registrar (ext 231)'],
+  'Dr. Kavita Iyer': ['Dr. Kavita Iyer (ext 230)', 'Surgical registrar (ext 231)'],
 }
 const PAEDS = ['Dr. Rohan Fernandes', 'Dr. Ananya Bose']
 
@@ -122,7 +118,7 @@ export function freshWorld(now = Date.now()): { discharges: Discharge[]; ward: W
   const shift = shiftAt(now)
   const roster = shiftSettings().roster
   const discharges = freshDemo(now)
-  discharges.push(motherDischarge(now))
+  discharges.push(bed14Discharge(now))
   const byBed = new Map(discharges.filter((d) => d.steps[7].status !== 'done').map((d) => [String(d.bed), d]))
 
   const patients: Patient[] = []
@@ -235,13 +231,13 @@ export function freshWorld(now = Date.now()): { discharges: Discharge[]; ward: W
   return { discharges, ward: { patients, tasks, medicines, doses, watch, handovers, items, log } }
 }
 
-/** Bed 14's mother is going home with her baby, so the gate-pass rule (both complete) can be seen. */
-function motherDischarge(now: number): Discharge {
+/** Bed 14 is going home today: bill being settled, gate pass next. */
+function bed14Discharge(now: number): Discharge {
   const at = (m: number | null) => (m == null ? null : now + m * MIN)
   const mk = (id: Step['id'], name: string, ownerRole: string, owner: string | null, status: Step['status'], s: number | null, c: number | null): Step =>
     ({ id, name, ownerRole, owner, status, startedAt: at(s), completedAt: at(c), note: '' })
   return {
-    id: 'T010', bed: 14, patientId: 'P-418820', age: 29, payerType: 'Cash', insurer: 'None', numMedicines: 2, hasReturns: false,
+    id: 'T010', bed: 14, patientId: 'P-418820', age: 52, payerType: 'Cash', insurer: 'None', numMedicines: 2, hasReturns: false,
     advisedAt: at(-95)!,
     steps: [
       mk('advised', 'Discharge advised', 'Doctor', 'Dr. Kavita Iyer', 'done', -95, -95),

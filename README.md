@@ -4,14 +4,14 @@ _Formerly DischargeFlow. Renamed on 7 Dec 2026 once it grew from a discharge tra
 
 One live view of the ward: every handover, every discharge, who's doing what, and what's still open.
 
-A portfolio prototype for a hospital ward in India. **Synthetic data only.**
+A portfolio prototype for a general medical-surgical ward in a private multi-specialty hospital in India. **Synthetic data only**: every patient, nurse and doctor is fictional, and no real hospital is named or involved.
 This prototype shows live status and timings. It makes no predictions.
 
 ## What it does today
 
 - **Overview** (`#/overview`, manager and charge nurse): the ward right now (patients by condition, open and overdue tasks and doses, discharges in progress and running late), this shift's handover progress, patients needing attention, today so far (average discharge time, slowest step, handovers on time vs late), a live activity feed, and three 30-day charts (handover finish time by shift, critical items acknowledged, average discharge time). CSV export, one row per day. The manager lands here.
 - **Handover** (`#/handover`): the outgoing nurse marks each patient ready; the incoming nurse ticks every critical item and acknowledges. Nurses land here.
-- **Patient card** (`#/patient/:id`): one-line story, condition (set by the nurse), allergy banner, key concern, if-then plan, tasks, medicine reminders, watch items, care team, family, notes and the patient's own activity log. Babies link to their mother.
+- **Patient card** (`#/patient/:id`): one-line story, condition (set by the nurse), allergy banner, key concern, if-then plan, tasks, medicine reminders, watch items, care team, family, notes and the patient's own activity log.
 - **Quick update by voice** (on the patient card, nurses only): speak or type a note in Hinglish, see it sorted into a draft (condition, key concern, what was done, new tasks with times, family note), fix anything marked "Please check", then Save. Free: speech-to-text is the browser's own (Chrome/Edge, "basic accuracy"; Chrome sends the audio to Google to transcribe it, and Wardline never stores audio), and the sorting is simple rules in `src/lib/voiceDraft.ts`, not AI. It only rearranges the nurse's own words: no diagnoses, no doses, nothing saved until confirmed. Three sample Hinglish notes are built in for demos.
 - **Handover history** (`#/handover/history`) and a one-page **handover sheet** to print (`#/handover/print`).
 - **Discharges** (`#/`): every discharge in progress, the step holding each one up, and who owns it.
@@ -30,8 +30,7 @@ This prototype shows live status and timings. It makes no predictions.
 | Overdue task / dose | Its due time has passed and it isn't done (doses due in the next 30 min show too) |
 | Handover gaps | Watch or Critical with no if-then plan; a task with no due time or owner; no medicines listed for the next shift. Shown as a gentle check, never a block, and logged if handed over anyway |
 | Late handover | Finished more than 30 min after the shift change |
-| Paediatrician review overdue | Baby's review not done within the hours set in Settings (12h by default) |
-| Mother–baby gate pass | The gate pass waits until the baby's checklist is complete (the database enforces this too) |
+| Mother–baby rules (switched off) | Built for maternity wards: a paediatrician-review flag, and a gate pass that waits for the baby's checklist (the database enforces this too). The demo is a general ward with no newborns, so these never show. Add a `baby` to a patient in `src/lib/demoWard.ts` to see them |
 
 ## History of the idea
 
@@ -96,3 +95,9 @@ Voice notes only rearrange the nurse's own words, and nothing is saved until the
 - Empty, loading, offline (with both print sheets one tap away), error, first handover of the shift and handover complete all have their own screens.
 - Reduced motion turns off the loading shimmer and the recording pulse.
 - Not done yet: a hands-on VoiceOver pass, and testing a real paper print.
+
+## Keeping the live demo working
+
+- **If the database is asleep** (free Supabase projects pause after about a week with no visits), the app notices within 6 seconds and opens the built-in demo ward instead, with a small note. Visitors never see an error screen. Try it with `?db=asleep` in the address.
+- **Keep-awake job:** `.github/workflows/keep-database-awake.yml` visits the database every 3 days so it doesn't fall asleep. Run it by hand from the repository's Actions tab. A `401 permission denied` reply is expected: the database answered, and signed-out visitors can't read ward data. GitHub turns scheduled jobs off after 60 days with no activity in the repository (it emails a warning first); press "Enable" in the Actions tab if that happens.
+

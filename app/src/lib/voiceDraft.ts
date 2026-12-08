@@ -195,7 +195,7 @@ export const SAMPLE_NOTES: { label: string; text: string }[] = [
     text: 'Patient ko raat se bukhar hai, 101 tha. Paracetamol 6 baje de diya. Family pareshan hai, beta raat ko rukega. Subah 8 baje CBC sample bhejna hai.',
   },
   {
-    label: 'Mother and baby',
-    text: 'Mother ne first feed kara diya, baby theek hai. Baby ka vaccine abhi baaki hai. 2 ghante mein BCG lagana hai. Paediatrician ko inform kar diya.',
+    label: 'Post-op pain',
+    text: 'Knee wale patient ka pain abhi bhi 7 hai, rescue dose de diya. Drain mein 50 ml aaya. 1 ghante mein pain score dobara check karna hai. Physio ko inform kar diya, kal subah walk karana hai.',
   },
 ]
