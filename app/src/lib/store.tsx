@@ -13,6 +13,7 @@ import type { Change, Ctx as OpCtx } from './wardOps'
 import { DEMO_STATE, setIntroDone } from './demoState'
 import { applySettings, DEFAULT_SETTINGS, type Settings } from './thresholds'
 import { ROLES } from './meta'
+import { onWard } from './beds'
 import { CLOUD, databaseAwake } from './supabase'
 import { CloudStoreProvider } from './cloudStore'
 import { PageSkeleton } from '../components/States'
@@ -38,7 +39,7 @@ export const STATUS_WORD: Record<Status, string> = {
   not_needed: 'Not needed',
 }
 
-export interface NewDischarge { bed: number; payerType: PayerType; insurer: string; doctor: string }
+export interface NewDischarge { bed: number; payerType: PayerType; insurer: string; doctor: string; patientId?: string; age?: number }
 
 export interface Store {
   /** 'cloud' when connected to Supabase, 'local' when saving in this browser only. */
@@ -121,7 +122,7 @@ function LocalStoreProvider({ children }: { children: ReactNode }) {
   }
 
   const store: Store = {
-    ward: state.ward,
+    ward: onWard(state.ward, state.discharges),
     wardAct(op) {
       setState((prev) => {
         try {
@@ -170,7 +171,7 @@ function LocalStoreProvider({ children }: { children: ReactNode }) {
       updateStep(dischargeId, before.id, () => before, `Undid last change to “${before.name}”`)
     },
 
-    startDischarge({ bed, payerType, insurer, doctor }) {
+    startDischarge({ bed, payerType, insurer, doctor, patientId, age }) {
       const now = Date.now()
       const id = `N${now.toString(36).toUpperCase()}`
       const needsTpa = payerType === 'TPA' || payerType === 'Govt scheme'
@@ -183,7 +184,7 @@ function LocalStoreProvider({ children }: { children: ReactNode }) {
         note: '',
       }))
       const d: Discharge = {
-        id, bed, patientId: `P-${Math.floor(100000 + Math.random() * 900000)}`, age: 0,
+        id, bed, patientId: patientId ?? `P-${Math.floor(100000 + Math.random() * 900000)}`, age: age ?? 0,
         payerType, insurer, numMedicines: 0, hasReturns: false, advisedAt: now, steps,
         log: [{ at: now, who: actingAs, text: `Started discharge (advised by ${doctor})` }],
       }

@@ -20,6 +20,7 @@ import { DEMO_PASSWORD, demoEmail, supabase } from './supabase'
 import { applySettings, DEFAULT_SETTINGS, type Settings } from './thresholds'
 import { freshWorld } from './demoWard'
 import { fromRow, resetPayload, toRow } from './wardDb'
+import { onWard } from './beds'
 import type { Change } from './wardOps'
 import type { Discharge, Dose, Handover, HandoverItem, LogEntry, Medicine, Patient, Status, Step, StepId, Task, WardData, WatchItem } from './types'
 
@@ -230,7 +231,7 @@ export function CloudStoreProvider({ children }: { children: ReactNode }) {
   }
 
   const store: Store = {
-    ward: ward.clinical,
+    ward: onWard(ward.clinical, ward.discharges),
     wardAct(op) {
       let ch: Change
       try { ch = op(latest.current!.clinical, { who: actingAs, now: Date.now() }) } catch { return }
@@ -272,7 +273,7 @@ export function CloudStoreProvider({ children }: { children: ReactNode }) {
     setNote: (dischargeId, stepId, note) => { updateStep(dischargeId, stepId, (s) => ({ ...s, note })) },
     restoreStep: (dischargeId, before) => { updateStep(dischargeId, before.id, () => before) },
 
-    startDischarge({ bed, payerType, insurer, doctor }) {
+    startDischarge({ bed, payerType, insurer, doctor, patientId, age }) {
       const now = Date.now()
       const id = `N${now.toString(36).toUpperCase()}`
       const needsTpa = payerType === 'TPA' || payerType === 'Govt scheme'
@@ -285,7 +286,7 @@ export function CloudStoreProvider({ children }: { children: ReactNode }) {
         note: '',
       }))
       const d: Discharge = {
-        id, bed, patientId: `P-${Math.floor(100000 + Math.random() * 900000)}`, age: 0, payerType, insurer,
+        id, bed, patientId: patientId ?? `P-${Math.floor(100000 + Math.random() * 900000)}`, age: age ?? 0, payerType, insurer,
         numMedicines: 0, hasReturns: false, advisedAt: now, steps,
         log: [{ at: now, who: actingAs, text: `Started discharge (advised by ${doctor})` }],
       }
@@ -293,7 +294,7 @@ export function CloudStoreProvider({ children }: { children: ReactNode }) {
         (w) => ({ ...w, discharges: [d, ...w.discharges] }),
         async () => {
           const a = await supabase.from('discharges').insert({
-            id, ward_id: me!.wardId, bed, patient_id: d.patientId, payer_type: payerType, insurer,
+            id, ward_id: me!.wardId, bed, patient_id: d.patientId, age: d.age, payer_type: payerType, insurer,
             advised_at: iso(now), created_by: actingAs,
           })
           if (a.error) return a

@@ -12,6 +12,7 @@ import { dailyTrend } from '../lib/insights'
 import { STEP_SHORT } from '../lib/meta'
 import { criticalAckByDay, handoverTimeByShift, needsAttention, overviewCsv, recentActivity, todaySoFar, wardNow } from '../lib/overview'
 import { useStore } from '../lib/store'
+import { BED_COUNT, freeBeds } from '../lib/beds'
 import { bottleneck, delayScore, isPastTarget, targetMin, tatMin } from '../lib/thresholds'
 import { clockTime, formatMins } from '../lib/timers'
 
@@ -34,10 +35,12 @@ export function Overview({ now }: { now: number }) {
   const tatLast7 = tat.slice(-7).reduce((s, d) => s + d.avg, 0) / Math.max(1, tat.slice(-7).length)
 
   const { critical, watch, stable } = n.byCondition
+  const free = freeBeds(ward, discharges).length
   const overdue = n.overdueTasks + n.overdueDoses
   const sentence = n.patients === 0 ? `No patients on the ward. ${n.active.length ? `${n.active.length} discharges in progress.` : ''}`.trim() : `${n.patients} patients: ${critical} Critical, ${watch} Watch, ${stable} Stable. ` +
     `${overdue === 0 ? 'Nothing overdue' : `${overdue} overdue (${n.overdueTasks} task${n.overdueTasks === 1 ? '' : 's'}, ${n.overdueDoses} dose${n.overdueDoses === 1 ? '' : 's'})`}. ` +
-    `${n.active.length} discharge${n.active.length === 1 ? '' : 's'} in progress${n.late.length ? `, ${n.late.length} running late` : ''}.`
+    `${n.active.length} discharge${n.active.length === 1 ? '' : 's'} in progress${n.late.length ? `, ${n.late.length} running late` : ''}. ` +
+    `${free} of ${BED_COUNT} beds free.`
 
   function exportCsv() {
     const blob = new Blob([overviewCsv(ward, settings.wardName, target)], { type: 'text/csv' })

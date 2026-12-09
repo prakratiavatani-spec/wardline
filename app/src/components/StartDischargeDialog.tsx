@@ -5,24 +5,31 @@ import { X } from 'lucide-react'
 import { insurerFor, PAYERS, STAFF, TPA_INSURERS } from '../lib/meta'
 import { useStore } from '../lib/store'
 import { isComplete } from '../lib/thresholds'
+import { linkDischarge } from '../lib/wardOps'
 import type { PayerType } from '../lib/types'
 
 export function StartDischargeDialog({ onClose }: { onClose: () => void }) {
   const ref = useRef<HTMLDialogElement>(null)
-  const { discharges, startDischarge } = useStore()
-  const busyBeds = new Set(discharges.filter((d) => !isComplete(d)).map((d) => d.bed))
-  const freeBeds = Array.from({ length: 30 }, (_, i) => i + 1).filter((b) => !busyBeds.has(b))
+  const { discharges, startDischarge, ward, wardAct } = useStore()
+  // Only patients on the ward who aren't already going home. Their card gets tied to this discharge.
+  const busyBeds = new Set(discharges.filter((d) => !isComplete(d)).map((d) => String(d.bed)))
+  const patients = ward.patients.filter((p) => !p.motherId && !busyBeds.has(String(p.bed)))
+    .sort((a, b) => Number(a.bed) - Number(b.bed))
 
-  const [bed, setBed] = useState(freeBeds[0])
+  const [pid, setPid] = useState(patients[0]?.id ?? '')
+  const patient = patients.find((p) => p.id === pid)
   const [payer, setPayer] = useState<PayerType>('Cash')
   const [insurer, setInsurer] = useState(TPA_INSURERS[0])
-  const [doctor, setDoctor] = useState(STAFF['Doctor'][0])
+  const [doctor, setDoctor] = useState(patients[0]?.doctor && STAFF['Doctor'].includes(patients[0].doctor) ? patients[0].doctor : STAFF['Doctor'][0])
 
   useEffect(() => { ref.current?.showModal() }, [])
 
   function submit(e: React.FormEvent) {
     e.preventDefault()
-    const id = startDischarge({ bed, payerType: payer, insurer: insurerFor(payer, insurer), doctor })
+    if (!patient) return
+    const id = startDischarge({ bed: Number(patient.bed), payerType: payer, insurer: insurerFor(payer, insurer), doctor,
+      patientId: patient.patientId, age: parseInt(patient.ageSex) || 0 })
+    wardAct((w) => linkDischarge(w, patient.id, id))
     onClose()
     window.location.hash = `#/discharge/${id}`
   }
@@ -45,11 +52,16 @@ export function StartDischargeDialog({ onClose }: { onClose: () => void }) {
         </div>
 
         <label className="block text-sm font-medium text-ink-2">
-          Bed
-          <select className={field} value={bed} onChange={(e) => setBed(Number(e.target.value))}>
-            {freeBeds.map((b) => <option key={b} value={b}>Bed {b}</option>)}
+          Patient
+          <select className={field} value={pid} onChange={(e) => {
+            setPid(e.target.value)
+            const d = patients.find((p) => p.id === e.target.value)?.doctor
+            if (d && STAFF['Doctor'].includes(d)) setDoctor(d)
+          }}>
+            {patients.map((p) => <option key={p.id} value={p.id}>Bed {p.bed} · {p.ageSex} · {p.diagnosis}</option>)}
           </select>
         </label>
+        {patients.length === 0 && <p className="text-sm text-ink-3">Everyone on the ward is already going home.</p>}
 
         <fieldset>
           <legend className="text-sm font-medium text-ink-2">Payer type</legend>
@@ -82,11 +94,11 @@ export function StartDischargeDialog({ onClose }: { onClose: () => void }) {
           </select>
         </label>
 
-        <p className="text-xs text-ink-3">A new patient ID is generated. No names are stored.</p>
+        <p className="text-xs text-ink-3">When the gate pass is done, the patient leaves the ward lists and the bed shows as free.</p>
 
         <div className="flex justify-end gap-2">
           <button type="button" className="btn btn-ghost" onClick={() => ref.current?.close()}>Cancel</button>
-          <button type="submit" className="btn btn-primary">Start discharge</button>
+          <button type="submit" className="btn btn-primary" disabled={!patient}>Start discharge</button>
         </div>
       </form>
     </dialog>

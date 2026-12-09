@@ -1,8 +1,10 @@
 // Screen H1: the handover board. One row per patient, so the incoming nurse can see who is
 // Critical, what is overdue and what isn't acknowledged yet, without opening a single card.
 import { useState } from 'react'
-import { AlertCircle, ArrowRightLeft, Baby, CheckCircle2, ChevronRight, CircleDashed, ClipboardCheck, History, ListChecks, Printer, TriangleAlert } from 'lucide-react'
+import { AlertCircle, ArrowRightLeft, Baby, CheckCircle2, ChevronRight, CircleDashed, ClipboardCheck, History, ListChecks, Printer, TriangleAlert, UserPlus } from 'lucide-react'
+import { AdmitDialog } from '../components/AdmitDialog'
 import { BabyLink, ConditionPill, DueChip, FlagChips } from '../components/HandoverBits'
+import { BED_COUNT, freeBeds } from '../lib/beds'
 import {
   activeHandover, babyOf, criticalItems, dosesNeedingAttention, handoverSummary, itemFor, motherOf,
   openTasks, overdueTasks, paedReviewOverdue, SHIFT_LABEL, shiftAt, sortForHandover, watchOverdue,
@@ -150,9 +152,19 @@ export function HandoverBoard({ now }: { now: number }) {
 const nextOf = (h: Handover) => (h.shift === 'morning' ? 'evening' : h.shift === 'evening' ? 'night' : 'morning')
 
 function Title() {
+  const { ward, discharges, role } = useStore()
+  const [admitting, setAdmitting] = useState(false)
+  const free = freeBeds(ward, discharges).length
   return (
-    <div>
-      <h1 className="text-[28px] font-semibold tracking-[-0.02em]">Handover</h1>
+    <div className="flex flex-wrap items-end justify-between gap-3">
+      <div>
+        <h1 className="text-[28px] font-semibold tracking-[-0.02em]">Handover</h1>
+        <p className="text-sm text-ink-3"><span className="tnum">{ward.patients.length}</span> patients on the ward · <span className="tnum">{free}</span> of {BED_COUNT} beds free</p>
+      </div>
+      {isNurse(role) && (
+        <button className="btn btn-ghost" onClick={() => setAdmitting(true)}><UserPlus size={16} aria-hidden /> Admit patient</button>
+      )}
+      {admitting && <AdmitDialog onClose={() => setAdmitting(false)} />}
     </div>
   )
 }

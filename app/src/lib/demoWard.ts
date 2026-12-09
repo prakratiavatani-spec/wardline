@@ -104,7 +104,7 @@ const PATIENTS: Seed[] = [
     doctor: 'Dr. Meera Rao', meds: [['Tab. Azithromycin 500 mg', 'oral', ['08:00']]], tasks: [] },
 ]
 
-const ESCALATION: Record<string, string[]> = {
+export const ESCALATION: Record<string, string[]> = {
   'Dr. Arjun Pillai': ['Dr. Arjun Pillai (ext 214)', 'Duty registrar (ext 200)'],
   'Dr. Meera Rao': ['Dr. Meera Rao (ext 216)', 'Duty registrar (ext 200)'],
   'Dr. Sana Qureshi': ['Dr. Sana Qureshi (ext 218)', 'Duty registrar (ext 200)'],

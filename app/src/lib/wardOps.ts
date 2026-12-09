@@ -4,6 +4,7 @@
 // saves the changed rows to Supabase, where the database writes the log itself.
 import { activeHandover, allCriticalAcked, completenessWarnings, criticalItems, itemFor, shiftAt } from './handover'
 import { clockTime } from './timers'
+import { ESCALATION } from './demoWard'
 import type { Condition, Handover, HandoverItem, Patient, Task, WardData } from './types'
 
 export type Table = 'patients' | 'tasks' | 'medicine_doses' | 'watch_items' | 'handovers' | 'handover_items'
@@ -188,4 +189,35 @@ export function setTaskOwner(w: WardData, taskId: string, owner: string | null):
   const row: Task = { ...t, owner }
   return { ward: { ...w, tasks: w.tasks.map((x) => (x.id === taskId ? row : x)) }, writes: [{ table: 'tasks', row }],
     text: owner ? `${owner} took: ${t.text} (${bedOf(w, t.patientId)})` : `Unassigned: ${t.text} (${bedOf(w, t.patientId)})`, patientId: t.patientId }
+}
+
+// ── Admission and discharge ───────────────────────────────────────────────
+
+export interface Admission {
+  bed: number
+  ageSex: string        // "52M"
+  diagnosis: string     // short: "Kidney stone, removed"
+  doctor: string
+  condition: Patient['condition']
+  allergy: string       // empty if none known
+  family: string
+  id?: string           // chosen by the caller, so the screen can open the new card straight away
+}
+
+/** A new patient arrives in a free bed. The nurse fills in the rest of the card as the shift goes on. */
+export function admitPatient(w: WardData, a: Admission, c: Ctx): Change {
+  const p: Patient = {
+    id: a.id ?? `PT-${newId()}`, bed: String(a.bed), patientId: `P-${Math.floor(100000 + Math.random() * 900000)}`,
+    ageSex: a.ageSex, story: `${a.ageSex} · ${a.diagnosis} · admitted ${clockTime(c.now)}`, diagnosis: a.diagnosis,
+    condition: a.condition, concern: '', ifThen: [], flags: a.allergy ? ['allergy'] : [], allergy: a.allergy,
+    doctor: a.doctor, paediatrician: '', escalation: ESCALATION[a.doctor] ?? [], family: a.family, notes: '',
+    dischargeId: null, motherId: null, bornAt: null,
+  }
+  return { ward: { ...w, patients: [...w.patients, p] }, writes: [{ table: 'patients', row: p }], text: `Admitted to bed ${a.bed}: ${a.ageSex}, ${a.diagnosis}`, patientId: p.id }
+}
+
+/** Ties a patient's card to the discharge just started for them, so the bed frees once the gate pass is done. */
+export function linkDischarge(w: WardData, pid: string, dischargeId: string): Change {
+  const { ward, row } = patchPatient(w, pid, { dischargeId })
+  return { ward, writes: [{ table: 'patients', row }], text: `Discharge started for ${bedOf(w, pid)}`, patientId: pid }
 }
