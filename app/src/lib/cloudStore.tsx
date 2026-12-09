@@ -162,7 +162,12 @@ export function CloudStoreProvider({ children }: { children: ReactNode }) {
   // 3. Load once, then reload whenever anyone changes anything in this ward.
   useEffect(() => {
     if (!me) return
-    reload()
+    // The demo ward ages (times are built from "now"). If nobody has reset it for 6 hours,
+    // the database swaps in a freshly built one first; otherwise this does nothing.
+    const world = freshWorld()
+    Promise.resolve(supabase.rpc('refresh_if_stale', { payload: resetPayload(me.wardId, world.discharges, world.ward) }))
+      .catch(() => {})
+      .finally(() => reload())
     // Several changes often arrive together (a step and its log line), so wait 150 ms and load once.
     const soon = () => { clearTimeout(reloadTimer.current); reloadTimer.current = window.setTimeout(reload, 150) }
     const channel = supabase.channel(`ward-${me.wardId}`)

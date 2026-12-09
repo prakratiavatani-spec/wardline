@@ -106,6 +106,7 @@ Voice notes only rearrange the nurse's own words, and nothing is saved until the
 ## Keeping the live demo working
 
 - **If the database is asleep** (free Supabase projects pause after about a week with no visits), the app notices within 6 seconds and opens the built-in demo ward instead, with a small note. Visitors never see an error screen. Try it with `?db=asleep` in the address.
+- **Always looks like today:** the demo ward's times are built from "now", so it would age. When anyone signs in and the ward hasn't been reset for 6 hours, the app builds a fresh ward and the database swaps it in (`supabase/003_fresh_demo.sql`, `refresh_if_stale`). Otherwise nothing happens, so a live two-device demo is never wiped mid-session. No secret key is involved.
 - **Keep-awake job:** `.github/workflows/keep-database-awake.yml` visits the database every 3 days so it doesn't fall asleep. Run it by hand from the repository's Actions tab. A `401 permission denied` reply is expected: the database answered, and signed-out visitors can't read ward data. GitHub turns scheduled jobs off after 60 days with no activity in the repository (it emails a warning first); press "Enable" in the Actions tab if that happens.
 - **Publishing a new version:** from `app/`, run `npx vercel deploy --prod`. Vercel builds it with the three public `VITE_` settings stored in the project (the demo password is public on purpose: it only opens the fictional demo logins). Every earlier version stays in the Vercel dashboard, so a bad release can be rolled back in one click.
 
