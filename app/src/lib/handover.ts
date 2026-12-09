@@ -65,6 +65,13 @@ export function activeHandover(w: WardData, now: number): Handover | null {
   return w.handovers.find((h) => h.id === shiftAt(now).handoverId) ?? null
 }
 
+/** The last finished handover before this one. Nurses told us gaps get filled by phoning whoever handed over last. */
+export function lastHandover(w: WardData, current: Handover | null): Handover | null {
+  return w.handovers
+    .filter((h) => h.completedAt != null && h.id !== current?.id)
+    .sort((a, b) => b.completedAt! - a.completedAt!)[0] ?? null
+}
+
 export function itemFor(w: WardData, handoverId: string, patientId: string): HandoverItem | undefined {
   return w.items.find((i) => i.handoverId === handoverId && i.patientId === patientId)
 }

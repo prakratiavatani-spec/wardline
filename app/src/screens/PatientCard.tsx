@@ -9,7 +9,7 @@ import {
 import { VoiceNote } from '../components/VoiceNote'
 import { BabyLink, ConditionPicker, ConditionPill, DueChip, FLAG_WORD, FlagChips } from '../components/HandoverBits'
 import {
-  activeHandover, allCriticalAcked, babyOf, completenessWarnings, criticalItems, dosesBetween, isOverdue, itemFor,
+  activeHandover, allCriticalAcked, babyOf, completenessWarnings, criticalItems, dosesBetween, isOverdue, itemFor, lastHandover,
   motherOf, paedReviewOverdue, shiftAt, watchDueAt,
 } from '../lib/handover'
 import { useHandoverMode } from '../lib/handoverMode'
@@ -133,6 +133,7 @@ function HandoverBox({ p, now, canEdit }: { p: Patient; now: number; canEdit: bo
   const crit = criticalItems(ward, p, now)
   const warnings = completenessWarnings(ward, p, now)
   const allTicked = allCriticalAcked(ward, item, p, now)
+  const last = lastHandover(ward, h)
 
   return (
     <section className="card p-5 sm:p-6" aria-labelledby="hb-title">
@@ -144,6 +145,12 @@ function HandoverBox({ p, now, canEdit }: { p: Patient; now: number; canEdit: bo
           </button>
         )}
       </div>
+      {last && (
+        <p className="mt-1 flex items-start gap-1.5 text-xs text-ink-3">
+          <Phone size={13} className="mt-0.5 shrink-0" aria-hidden />
+          <span>Last handover: {last.outgoing} → {last.incoming} at <span className="tnum">{clockTime(last.completedAt!)}</span>. Something unclear from that shift? Call {last.outgoing}.</span>
+        </p>
+      )}
 
       {item?.ackAt ? (
         <p className="mt-3 flex items-center gap-2 text-sm font-medium text-st-green-text">

@@ -80,6 +80,9 @@ export function Login() {
       <p className="mt-4 flex items-center gap-1.5 text-xs text-ink-3">
         <FlaskConical size={13} aria-hidden /> Synthetic data and fictional people. This prototype shows live status and timings. It makes no predictions.
       </p>
+      <p className="mt-2 text-xs text-ink-3">
+        Made for the ward's own devices: a hospital-issued phone or the nurses' station screen. Many wards keep personal phones out for infection control.
+      </p>
     </main>
   )
 }

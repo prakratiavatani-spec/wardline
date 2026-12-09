@@ -13,7 +13,7 @@ This prototype shows live status and timings. It makes no predictions.
 
 - **Overview** (`#/overview`, manager and charge nurse): the ward right now (patients by condition, open and overdue tasks and doses, discharges in progress and running late), this shift's handover progress, patients needing attention, today so far (average discharge time, slowest step, handovers on time vs late), a live activity feed, and three 30-day charts (handover finish time by shift, critical items acknowledged, average discharge time). CSV export, one row per day. The manager lands here.
 - **Handover** (`#/handover`): the outgoing nurse marks each patient ready; the incoming nurse ticks every critical item and acknowledges. Nurses land here.
-- **Patient card** (`#/patient/:id`): one-line story, condition (set by the nurse), allergy banner, key concern, if-then plan, tasks, medicine reminders, watch items, care team, family, notes and the patient's own activity log.
+- **Patient card** (`#/patient/:id`): who handed over last (so the next nurse knows who to call), one-line story, condition (set by the nurse), allergy banner, key concern, if-then plan, tasks, medicine reminders, watch items, care team, family, notes and the patient's own activity log.
 - **Quick update by voice** (on the patient card, nurses only): speak or type a note in Hinglish, see it sorted into a draft (condition, key concern, what was done, new tasks with times, family note), fix anything marked "Please check", then Save. Free: speech-to-text is the browser's own (Chrome/Edge, "basic accuracy"; Chrome sends the audio to Google to transcribe it, and Wardline never stores audio), and the sorting is simple rules in `src/lib/voiceDraft.ts`, not AI. It only rearranges the nurse's own words: no diagnoses, no doses, nothing saved until confirmed. Three sample Hinglish notes are built in for demos.
 - **Handover history** (`#/handover/history`) and a one-page **handover sheet** to print (`#/handover/print`).
 - **Discharges** (`#/`): every discharge in progress, the step holding each one up, and who owns it.
@@ -41,6 +41,11 @@ The first version predicted which discharges would run late (see
 prediction wasn't trusted or needed: the doctor decides discharge, emergencies are
 unpredictable, and the bigger daily gap is shift handover. So the predictions were
 removed, and the app became a live ward coordination tool (PRD add-on, M8 to M12, all built).
+
+A second nurse interview (December 2026) changed two more things:
+
+- **Devices.** Personal phones and computers are kept away from the bedside for infection control. So Wardline is framed for the ward's own devices, a hospital-issued phone or the nurses' station screen, where nurses update cards after their rounds.
+- **Who to call.** When something is missed at handover, nurses phone whoever handed over last. The patient card now names the last handover and that nurse.
 
 ## Run it
 
